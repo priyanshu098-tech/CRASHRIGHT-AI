@@ -42,6 +42,9 @@ insert into public.crashright_audit_events (seq,ts_iso,incident_id,type,payload,
 select ${genesis.seq}, ${quote(genesis.ts_iso)}, ${quote(genesis.incident_id)}, ${quote(genesis.type)}, ${quote(JSON.stringify(genesis.payload))}::jsonb, ${quote(genesis.prev_hash)}, ${quote(genesis.hash)}
 where not exists (select 1 from public.crashright_audit_events)
 on conflict do nothing;
+
+-- Explicit genesis sequence values do not advance an identity sequence.
+select setval('public.crashright_audit_events_seq_seq', (select coalesce(max(seq), 1) from public.crashright_audit_events), true);
 `;
 
 writeFileSync(new URL("../supabase/seed.sql", import.meta.url), sql);

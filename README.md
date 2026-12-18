@@ -227,7 +227,7 @@ To regenerate the deterministic SQL seed after intentionally changing `lib/seed.
 npm run seed:sql
 ```
 
-The schema creates collision-safe `public.crashright_hospitals`, `public.crashright_hospital_capabilities`, `public.crashright_incidents`, `public.crashright_audit_events`, and `public.crashright_simulation_runs` tables, with indexes, an append-only audit trigger, and server-only RLS settings with no public policies. The prefix is a deliberate shared-project safety adjustment: an unrelated `public.hospitals` table exists, and the connected database role cannot change PostgREST schema exposure. No existing table is altered. Production identity and least-privilege policies remain a hardening task. If Supabase is unreachable, the application degrades to memory and `/api/health` reports `memory`.
+The schema creates collision-safe `public.crashright_hospitals`, `public.crashright_hospital_capabilities`, `public.crashright_incidents`, `public.crashright_audit_events`, and `public.crashright_simulation_runs` tables, with indexes, an append-only audit trigger, and server-only RLS settings with no public policies. The prefix is retained so the same migration can be applied safely to a shared project without colliding with unrelated table names. The recorded release uses the dedicated free Supabase project `lsxbilkxixqfkgrskbqy` in `ap-south-1`; no pre-existing table is altered. Production identity and least-privilege policies remain a hardening task. If Supabase is unreachable, the application degrades to memory and `/api/health` reports `memory`.
 
 ### Vercel deployment
 

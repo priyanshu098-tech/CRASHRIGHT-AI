@@ -85,3 +85,6 @@ insert into public.crashright_audit_events (seq,ts_iso,incident_id,type,payload,
 select 1, '2026-01-01T00:00:00.000Z', 'SYSTEM', 'system_seeded', '{"hospitals":8,"capability_notice":"PoC seed data — verify with hospital","store":"supabase"}'::jsonb, '0000000000000000000000000000000000000000000000000000000000000000', 'a59f7c91ab2fd05f23443d2b82c2b3ac8649e4fc1432ee75a533ad037045b5bd'
 where not exists (select 1 from public.crashright_audit_events)
 on conflict do nothing;
+
+-- Explicit genesis sequence values do not advance an identity sequence.
+select setval('public.crashright_audit_events_seq_seq', (select coalesce(max(seq), 1) from public.crashright_audit_events), true);
