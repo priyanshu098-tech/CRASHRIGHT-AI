@@ -366,13 +366,3 @@ These high surrogate values are produced by the synthetic hospital set, corridor
 ![CRASHRIGHT AI UI schematic — not a product screenshot](docs/ui-schematic.svg)
 
 This is a labelled UI schematic, not a captured product screenshot. Replace it with reviewed Playwright captures when release screenshots are required.
-
-## 8. Team
-
-- **[YOUR NAME — ROLE]**
-- Partner contact: **[INSERT PARTNER EMAIL]**
-- Medical governance reviewer: **[INSERT NAME AND ROLE AFTER REVIEW]**
-- Qualified legal/privacy reviewer: **[INSERT NAME AND ROLE AFTER REVIEW]**
-
-Assistant-generated PoC code requires human engineering, medical, security, legal, and operational review before any external operational use.
-**[INSERT NAME AND ROLE AFTER REVIEW]**
