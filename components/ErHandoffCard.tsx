@@ -1,0 +1,38 @@
+"use client";
+
+import { Download, Printer, ShieldCheck } from "lucide-react";
+import { CAPABILITY_SEED_NOTICE } from "@/lib/constants";
+import { formatUtc } from "@/lib/format";
+import type { HandoffPayload } from "@/lib/types";
+
+export default function ErHandoffCard({ handoff }: { handoff: HandoffPayload }) {
+  const download = () => {
+    const blob = new Blob([JSON.stringify(handoff, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const anchor = document.createElement("a");
+    anchor.href = url;
+    anchor.download = `${handoff.incident_id}-ER-handoff.json`;
+    anchor.click();
+    URL.revokeObjectURL(url);
+  };
+  const criticalRows = [
+    ["Responding", handoff.incident.critical.responding],
+    ["Heavy bleeding", handoff.incident.critical.heavy_bleeding],
+    ["Trapped", handoff.incident.critical.trapped],
+    ["Fire", handoff.incident.critical.fire],
+  ];
+  return (
+    <article className="handoff-print glass mx-auto max-w-5xl overflow-hidden">
+      <div className="no-print flex flex-wrap items-center justify-between gap-3 border-b border-slate-700/40 bg-slate-950/70 p-4"><div><p className="eyebrow">ER handoff / controlled PoC document</p><p className="mt-1 text-xs text-slate-500">Print or download JSON. No patient identity fields are present.</p></div><div className="flex gap-2"><button type="button" onClick={download} className="btn-secondary"><Download className="h-4 w-4" />Download JSON</button><button type="button" onClick={() => window.print()} className="btn-primary"><Printer className="h-4 w-4" />Print / save PDF</button></div></div>
+      <header className="border-b border-slate-700/50 p-6 sm:p-8"><div className="flex flex-wrap items-start justify-between gap-4"><div><p className="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-cyan">CRASHRIGHT AI · PRE-ARRIVAL ER HANDOFF</p><h1 className="mt-3 text-2xl font-black tracking-tight text-white sm:text-3xl">Receiving destination handoff</h1><p className="numeric mt-2 text-xs text-slate-500">{handoff.incident_id} · generated {formatUtc(handoff.generated_at)}</p></div><span className={`chip ${handoff.confirmation.status === "override" ? "border-amber/40 bg-amber/10 text-amber" : "border-emerald/40 bg-emerald/10 text-emerald"}`}><ShieldCheck className="h-3.5 w-3.5" />{handoff.confirmation.status}</span></div><div className="print-banner mt-6 rounded-xl border-2 border-amber/50 bg-amber/10 p-4 text-center text-sm font-bold leading-6 text-amber-100">{handoff.banner}</div></header>
+      <div className="space-y-6 p-6 sm:p-8">
+        <section><h2 className="eyebrow">01 / Destination</h2><div className="mt-3 grid gap-4 rounded-xl border border-cyan/25 bg-cyan/[0.035] p-5 sm:grid-cols-2"><div><p className="text-xl font-bold text-white">{handoff.destination.hospital_name}</p><p className="mt-1 text-sm text-slate-400">{handoff.destination.segment} · {handoff.destination.hospital_id}</p><p className="mt-3 text-xs font-semibold text-amber">{CAPABILITY_SEED_NOTICE}</p></div><dl className="grid grid-cols-2 gap-3 text-xs"><div><dt className="micro">Estimated travel</dt><dd className="numeric mt-1 text-lg font-bold text-cyan">{handoff.destination.travel_min} min</dd></div><div><dt className="micro">Total heuristic cost</dt><dd className="numeric mt-1 text-lg font-bold text-white">{handoff.destination.total_cost} min</dd></div><div className="col-span-2"><dt className="micro">Travel source</dt><dd className="mt-1 leading-5 text-slate-400">{handoff.destination.travel_label} ({handoff.destination.travel_source})</dd></div></dl></div>{handoff.destination.flags.length > 0 && <ul className="mt-3 space-y-1">{handoff.destination.flags.map((flag) => <li key={flag} className="text-xs leading-5 text-amber">• {flag}</li>)}</ul>}</section>
+        <section><h2 className="eyebrow">02 / Incident observations</h2><div className="mt-3 overflow-hidden rounded-xl border border-slate-700/50"><table className="data-table"><tbody>{[["Mechanism", handoff.incident.mechanism], ["Injured count", handoff.incident.injured_count === 3 ? "3+" : handoff.incident.injured_count], ["Age band", handoff.incident.age_band], ["Helmet status", handoff.incident.helmet_status], ["Mass-casualty flag", handoff.incident.mass_casualty ? "ACTIVE" : "Not set"], ["Origin landmark", handoff.incident.location.landmark ?? "Not supplied"], ["Origin coordinates", handoff.incident.location.lat !== undefined ? `${handoff.incident.location.lat}, ${handoff.incident.location.lon}` : "Not supplied"], ...criticalRows].map(([label, value]) => <tr key={String(label)}><th className="w-44 normal-case tracking-normal text-slate-500">{label}</th><td className="font-medium text-slate-200">{String(value)}</td></tr>)}</tbody></table></div></section>
+        <section className="print-break"><h2 className="eyebrow">03 / Probable capability needs</h2><p className="mt-2 text-xs text-slate-500">Probable capability need — to be confirmed by dispatcher / medical officer.</p><div className="mt-3 overflow-hidden rounded-xl border border-slate-700/50"><table className="data-table"><thead><tr><th>Service</th><th>Strength</th><th>Transparent reason</th><th>Missing evidence</th></tr></thead><tbody>{handoff.needs.map((need) => <tr key={need.service}><td className="font-semibold text-slate-100">{need.service}</td><td><span className={`chip ${need.strength === "HIGH" ? "border-crimson/40 text-crimson" : need.strength === "MEDIUM" ? "border-amber/40 text-amber" : "border-cyan/40 text-cyan"}`}>{need.strength}</span></td><td className="leading-5">{need.reason}</td><td className="leading-5 text-amber">{need.missing_evidence.join("; ") || "None attached"}</td></tr>)}</tbody></table></div>{handoff.missing_evidence.length > 0 && <div className="mt-3 rounded-lg border border-amber/30 bg-amber/5 p-3"><p className="font-mono text-[10px] font-bold uppercase tracking-wider text-amber">Incident-level missing evidence</p><p className="mt-2 text-xs leading-5 text-slate-300">{handoff.missing_evidence.join(" · ")}</p></div>}</section>
+        <section><h2 className="eyebrow">04 / Pre-arrival review</h2><ol className="mt-3 grid gap-2 sm:grid-cols-2">{handoff.pre_arrival_actions.map((action, index) => <li key={action} className="flex gap-3 rounded-lg border border-slate-700/50 bg-slate-950/40 p-3 text-xs leading-5 text-slate-300"><span className="numeric font-bold text-cyan">{String(index + 1).padStart(2, "0")}</span>{action}</li>)}</ol></section>
+        <section><h2 className="eyebrow">05 / Confirmation and audit</h2><div className="mt-3 rounded-xl border border-slate-700/50 p-4 text-xs leading-6 text-slate-400"><p><strong className="text-slate-200">Status:</strong> {handoff.confirmation.status}</p><p><strong className="text-slate-200">Confirmed at:</strong> {formatUtc(handoff.confirmation.confirmed_at)}</p>{handoff.confirmation.override_reason && <p><strong className="text-slate-200">Override reason code:</strong> {handoff.confirmation.override_reason}</p>}<p><strong className="text-slate-200">Attestation:</strong> {handoff.confirmation.dispatcher_attestation}</p><p><strong className="text-slate-200">Confirmation audit seq:</strong> <span className="numeric">{handoff.audit_seq}</span></p></div></section>
+        <footer className="border-t border-slate-700/50 pt-5"><p className="text-xs font-semibold text-slate-300">{handoff.privacy_notice}</p><p className="mt-2 text-[10px] leading-5 text-slate-500">Decision-support PoC only. Capability values are synthetic seeds. Travel is an estimate. Authenticated dispatcher identity, clinical validation, and production legal review are not established.</p></footer>
+      </div>
+    </article>
+  );
+}

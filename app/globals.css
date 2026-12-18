@@ -1,0 +1,160 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --ink: #05070d;
+  --panel: #0a0f1c;
+  --cyan: #00e5ff;
+  --emerald: #00ff9d;
+  --amber: #ffb300;
+  --crimson: #ff3b5c;
+  --magenta: #ff2bd6;
+  --muted: #8291a9;
+  --line: rgba(148, 163, 184, 0.16);
+}
+
+* { box-sizing: border-box; }
+html { background: var(--ink); scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #e6edf7;
+  background:
+    radial-gradient(circle at 12% -10%, rgba(0, 229, 255, 0.10), transparent 34rem),
+    radial-gradient(circle at 92% 12%, rgba(255, 43, 214, 0.055), transparent 30rem),
+    radial-gradient(circle at 50% 100%, rgba(0, 255, 157, 0.04), transparent 36rem),
+    var(--ink);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-feature-settings: "ss01", "cv11";
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(0, 229, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 229, 255, 0.025) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, black, transparent 88%);
+}
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+  opacity: 0.022;
+  background: repeating-linear-gradient(to bottom, transparent 0, transparent 3px, #fff 4px);
+}
+::selection { color: #05070d; background: var(--cyan); }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; }
+button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+button:disabled { cursor: not-allowed; opacity: 0.48; }
+
+@layer components {
+  .glass {
+    @apply rounded-2xl border border-slate-700/40 bg-slate-950/60 shadow-glow backdrop-blur-xl;
+    background-image: linear-gradient(135deg, rgba(15, 23, 42, 0.78), rgba(5, 7, 13, 0.74));
+  }
+  .glass-subtle {
+    @apply rounded-xl border border-slate-700/30 bg-slate-950/40;
+  }
+  .eyebrow {
+    @apply font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-cyan;
+  }
+  .section-title {
+    @apply mt-2 text-lg font-semibold tracking-tight text-slate-100;
+  }
+  .muted { @apply text-sm leading-6 text-slate-400; }
+  .micro { @apply font-mono text-[10px] uppercase tracking-[0.14em] text-slate-500; }
+  .numeric { font-variant-numeric: tabular-nums slashed-zero; @apply font-mono; }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-cyan px-4 py-2.5 text-sm font-bold text-slate-950 transition hover:bg-emerald hover:shadow-emerald disabled:hover:bg-cyan;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-slate-600/60 bg-slate-900/70 px-4 py-2.5 text-sm font-semibold text-slate-200 transition hover:border-cyan/60 hover:text-cyan;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-3 py-2 text-sm font-medium text-slate-400 transition hover:bg-slate-800/70 hover:text-slate-100;
+  }
+  .input-dark {
+    @apply w-full rounded-lg border border-slate-700/70 bg-slate-950/80 px-3 py-2.5 text-sm text-slate-100 placeholder:text-slate-600 focus:border-cyan/70;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 font-mono text-[10px] font-semibold uppercase tracking-wider;
+  }
+  .data-table { @apply w-full border-collapse text-left text-xs; }
+  .data-table th { @apply border-b border-slate-700/60 bg-slate-900/60 px-3 py-3 font-mono text-[10px] uppercase tracking-wider text-slate-500; }
+  .data-table td { @apply border-b border-slate-800/70 px-3 py-3 align-top text-slate-300; }
+  .data-table tbody tr { @apply transition-colors hover:bg-cyan/[0.025]; }
+  .divider { @apply border-slate-700/40; }
+}
+
+.text-glow { text-shadow: 0 0 24px rgba(0, 229, 255, 0.32); }
+.emerald-glow { text-shadow: 0 0 24px rgba(0, 255, 157, 0.28); }
+.grid-fade {
+  background-image: linear-gradient(rgba(0,229,255,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(0,229,255,.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: radial-gradient(circle at center, black, transparent 78%);
+}
+.scan-line { animation: scan 8s linear infinite; }
+.radar-origin { transform-origin: center; transform-box: fill-box; }
+.route-dash { stroke-dasharray: 8 8; animation: dash 1.4s linear infinite; }
+.expired-pulse { animation: pulseSoft 1.4s ease-in-out infinite; }
+.custom-scroll { scrollbar-width: thin; scrollbar-color: rgba(0,229,255,.25) rgba(15,23,42,.4); }
+.custom-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+.custom-scroll::-webkit-scrollbar-track { background: rgba(15,23,42,.4); }
+.custom-scroll::-webkit-scrollbar-thumb { background: rgba(0,229,255,.25); border-radius: 999px; }
+.print-only { display: none; }
+
+@keyframes dash { to { stroke-dashoffset: -24; } }
+@keyframes radar { to { transform: rotate(360deg); } }
+@keyframes pulseSoft {
+  0%, 100% { opacity: .45; transform: scale(.86); }
+  50% { opacity: 1; transform: scale(1.14); }
+}
+@keyframes scan {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@page { size: A4; margin: 12mm; }
+@media print {
+  :root { color-scheme: light; }
+  html, body { background: #fff !important; color: #111 !important; }
+  body::before, body::after, .no-print, .scan-line { display: none !important; }
+  .print-only { display: block !important; }
+  main { padding: 0 !important; margin: 0 !important; max-width: none !important; }
+  .glass, .glass-subtle, .handoff-print {
+    background: #fff !important;
+    color: #111 !important;
+    border-color: #999 !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    break-inside: avoid;
+  }
+  .handoff-print { border: 0 !important; border-radius: 0 !important; }
+  .handoff-print * { color: #111 !important; border-color: #bbb !important; text-shadow: none !important; }
+  .handoff-print .print-banner { background: #eee !important; border: 2px solid #111 !important; color: #111 !important; }
+  .handoff-print table { font-size: 9pt; }
+  .handoff-print .print-break { break-before: page; }
+  a { text-decoration: none; }
+}
