@@ -16,6 +16,7 @@ The Arena session branch is fixed. Work is committed and pushed only to this bra
 | `npm test` | 7 test files passed; 30 tests passed; 0 failed; 0 skipped |
 | `npm run typecheck` | Passed; strict TypeScript |
 | `npm run build` | Passed; Next.js 16.5.3, optimized production build, all routes generated |
+| `npm audit` | 0 vulnerabilities after upgrading the development-only Vitest toolchain from 3.2.7 to 5.1.2; the prior run reported 1 moderate and 2 critical findings |
 | Local `verify:links` | `/`, `/dispatcher`, `/audit`, `/simulation`, `/evidence`, `/api/health`, and two deterministic `/api/simulate?seed=108` reads returned HTTP 200 |
 | Local intake workflow | Intake 201; rank 200; confirm 201; handoff page 200; global audit chain VALID |
 | Local stale-CT workflow | AIIMS recommendation changed to KIMS after CT expiry; AIIMS showed expired CT, +25 mismatch, +10 staleness, total 35; re-verification restored AIIMS; audit remained VALID |

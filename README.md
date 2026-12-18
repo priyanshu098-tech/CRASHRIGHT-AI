@@ -182,7 +182,7 @@ Metadata overrides same-named payload keys. The audit viewer recomputes the glob
 
 ### Local development
 
-Requirements: Node.js 20.9 or newer; Node.js 22 is used for the recorded release checks.
+Requirements: Node.js `^22.12.0 || ^24.0.0 || >=26.0.0`; Node.js 22.22.3 is used for the recorded local release checks and Node.js 26 for Vercel.
 
 ```bash
 git clone https://github.com/priyanshu098-tech/CRASHRIGHT-AI.git
