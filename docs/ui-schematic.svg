@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">CRASHRIGHT AI command center UI schematic</title>
+  <desc id="desc">A labelled interface schematic, not a product screenshot, showing intake, probable needs, corridor map, hospital ranking, and the mandatory safety banner.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#05070d"/><stop offset="1" stop-color="#0a1320"/></linearGradient>
+    <linearGradient id="road"><stop stop-color="#ff2bd6"/><stop offset=".5" stop-color="#00e5ff"/><stop offset="1" stop-color="#00ff9d"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#00e5ff" stroke-opacity=".05"/></pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/><rect width="1200" height="675" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1200" height="64" fill="#070b13" stroke="#1e293b"/>
+  <circle cx="38" cy="31" r="15" fill="#00e5ff" fill-opacity=".1" stroke="#00e5ff"/><path d="M28 31h7l4-9 6 18 4-9h7" fill="none" stroke="#00e5ff" stroke-width="2"/>
+  <text x="66" y="29" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">CRASHRIGHT AI</text>
+  <text x="66" y="45" fill="#64748b" font-family="monospace" font-size="8" letter-spacing="1">108 DECISION-SUPPORT COCKPIT</text>
+  <text x="430" y="36" fill="#94a3b8" font-family="Arial,sans-serif" font-size="12">Cockpit     Handoff     Audit     Simulation     Evidence</text>
+  <rect x="0" y="64" width="1200" height="34" fill="#ffb300" fill-opacity=".07" stroke="#ffb300" stroke-opacity=".25"/>
+  <text x="600" y="86" text-anchor="middle" fill="#fde68a" font-family="Arial,sans-serif" font-size="12" font-weight="700">Decision support. Not a diagnosis. ER team to assess on arrival.</text>
+  <text x="36" y="135" fill="#00e5ff" font-family="monospace" font-size="10" letter-spacing="2">LIVE COCKPIT / NH-16</text>
+  <text x="36" y="171" fill="#f8fafc" font-family="Arial,sans-serif" font-size="28" font-weight="700">Dispatcher decision cockpit</text>
+  <rect x="36" y="202" width="350" height="405" rx="16" fill="#0a0f1c" fill-opacity=".9" stroke="#334155"/>
+  <text x="58" y="234" fill="#00e5ff" font-family="monospace" font-size="9" letter-spacing="1">INTAKE / THREE PATHS</text>
+  <text x="58" y="260" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="17" font-weight="700">Bystander to dispatcher</text>
+  <rect x="58" y="282" width="306" height="36" rx="8" fill="#00e5ff" fill-opacity=".08"/>
+  <text x="211" y="305" text-anchor="middle" fill="#00e5ff" font-family="Arial,sans-serif" font-size="11">Web 3-Tap     SMS Numeric     Operator</text>
+  <text x="58" y="350" fill="#94a3b8" font-family="monospace" font-size="9">01 / MECHANISM</text>
+  <g fill="#00e5ff" fill-opacity=".06" stroke="#00e5ff" stroke-opacity=".5"><rect x="58" y="364" width="88" height="58" rx="9"/><rect x="154" y="364" width="88" height="58" rx="9"/><rect x="250" y="364" width="114" height="58" rx="9"/></g>
+  <g fill="#94a3b8" font-family="Arial,sans-serif" font-size="10" text-anchor="middle"><text x="102" y="398">Two-wheeler</text><text x="198" y="398">Car / jeep</text><text x="307" y="398">Bus / truck</text></g>
+  <text x="58" y="454" fill="#94a3b8" font-family="monospace" font-size="9">02 / CRITICAL OBSERVATIONS</text>
+  <g font-family="Arial,sans-serif" font-size="10"><text x="58" y="482" fill="#cbd5e1">Responding</text><text x="58" y="516" fill="#cbd5e1">Heavy bleeding</text><text x="58" y="550" fill="#cbd5e1">Trapped</text></g>
+  <g fill="#64748b" font-family="monospace" font-size="9" text-anchor="middle"><text x="290" y="482">YES  NO  UNKNOWN</text><text x="290" y="516">YES  NO  UNKNOWN</text><text x="290" y="550">YES  NO  UNKNOWN</text></g>
+  <rect x="58" y="574" width="306" height="38" rx="8" fill="#00e5ff"/><text x="211" y="598" text-anchor="middle" fill="#05070d" font-family="Arial,sans-serif" font-size="11" font-weight="700">Create intake + classify needs</text>
+  <rect x="406" y="202" width="758" height="194" rx="16" fill="#0a0f1c" fill-opacity=".9" stroke="#334155"/>
+  <text x="428" y="234" fill="#00e5ff" font-family="monospace" font-size="9" letter-spacing="1">01 / PROBABLE NEEDS</text>
+  <text x="428" y="260" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="17" font-weight="700">Capability signal, not a diagnosis</text>
+  <g><rect x="428" y="282" width="168" height="88" rx="10" fill="#ff3b5c" fill-opacity=".05" stroke="#ff3b5c" stroke-opacity=".35"/><rect x="608" y="282" width="168" height="88" rx="10" fill="#ffb300" fill-opacity=".05" stroke="#ffb300" stroke-opacity=".35"/><rect x="788" y="282" width="168" height="88" rx="10" fill="#00e5ff" fill-opacity=".05" stroke="#00e5ff" stroke-opacity=".35"/></g>
+  <g font-family="Arial,sans-serif"><text x="444" y="310" fill="#e2e8f0" font-size="13" font-weight="700">CT</text><text x="444" y="334" fill="#ff3b5c" font-size="10">HIGH</text><text x="624" y="310" fill="#e2e8f0" font-size="13" font-weight="700">Orthopaedics</text><text x="624" y="334" fill="#ff3b5c" font-size="10">HIGH</text><text x="804" y="310" fill="#e2e8f0" font-size="13" font-weight="700">TraumaBay</text><text x="804" y="334" fill="#ff3b5c" font-size="10">HIGH</text></g>
+  <rect x="976" y="282" width="166" height="88" rx="10" fill="#ffb300" fill-opacity=".04" stroke="#ffb300" stroke-opacity=".3"/><text x="992" y="310" fill="#ffb300" font-family="monospace" font-size="9">MISSING EVIDENCE</text><text x="992" y="334" fill="#94a3b8" font-family="Arial,sans-serif" font-size="10">Unknown stays visible</text>
+  <rect x="406" y="416" width="758" height="191" rx="16" fill="#0a0f1c" fill-opacity=".9" stroke="#334155"/>
+  <text x="428" y="448" fill="#00e5ff" font-family="monospace" font-size="9" letter-spacing="1">NH-16 / SPATIAL SCHEMATIC</text>
+  <path d="M480 560L610 520 760 488 940 448 1100 442" fill="none" stroke="#00e5ff" stroke-opacity=".12" stroke-width="14" stroke-linecap="round"/><path d="M480 560L610 520 760 488 940 448 1100 442" fill="none" stroke="url(#road)" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#05070d" stroke="#00e5ff" stroke-width="3"><circle cx="480" cy="560" r="7"/><circle cx="610" cy="520" r="7"/><circle cx="760" cy="488" r="7"/><circle cx="940" cy="448" r="7"/><circle cx="1100" cy="442" r="7"/></g>
+  <g fill="#94a3b8" font-family="monospace" font-size="9"><text x="462" y="582">TANGI</text><text x="590" y="542">KHORDHA</text><text x="730" y="510">BHUBANESWAR</text><text x="950" y="470">CUTTACK</text></g>
+  <rect x="36" y="627" width="1128" height="26" rx="6" fill="#00ff9d" fill-opacity=".04" stroke="#00ff9d" stroke-opacity=".2"/><text x="600" y="645" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">UI SCHEMATIC — NOT A PRODUCT SCREENSHOT · CAPABILITY FIELDS ARE PoC SEED DATA — VERIFY WITH HOSPITAL</text>
+</svg>
