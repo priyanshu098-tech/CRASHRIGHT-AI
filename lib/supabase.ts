@@ -1,6 +1,8 @@
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 
-const globalSupabase = globalThis as unknown as { __crashrightSupabaseAdmin?: SupabaseClient };
+export type SupabaseAdminClient = SupabaseClient<any, any, any, any, any>;
+
+const globalSupabase = globalThis as unknown as { __crashrightSupabaseAdmin?: SupabaseAdminClient };
 
 export function isSupabaseConfigured(): boolean {
   return Boolean(
@@ -11,7 +13,7 @@ export function isSupabaseConfigured(): boolean {
   );
 }
 
-export function getSupabaseAdmin(): SupabaseClient {
+export function getSupabaseAdmin(): SupabaseAdminClient {
   if (!isSupabaseConfigured()) throw new Error("Supabase server environment is not configured");
   if (!globalSupabase.__crashrightSupabaseAdmin) {
     globalSupabase.__crashrightSupabaseAdmin = createClient(

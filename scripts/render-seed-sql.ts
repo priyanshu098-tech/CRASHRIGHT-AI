@@ -29,18 +29,18 @@ const sql = `-- CRASHRIGHT AI deterministic synthetic PoC seed
 -- Run supabase/schema.sql first. Existing rows are preserved.
 -- Capability fields: PoC seed data — verify with hospital.
 
-insert into public.hospitals (id,name,lat,lon,segment,seed_notice) values
+insert into public.crashright_hospitals (id,name,lat,lon,segment,seed_notice) values
 ${hospitalValues.join(",\n")}
 on conflict (id) do nothing;
 
-insert into public.hospital_capabilities (hospital_id,service,status,verifier,verified_at,ttl_minutes) values
+insert into public.crashright_hospital_capabilities (hospital_id,service,status,verifier,verified_at,ttl_minutes) values
 ${capabilityValues.join(",\n")}
 on conflict (hospital_id,service) do nothing;
 
 -- Insert a deterministic genesis only when the audit table is completely empty.
-insert into public.audit_events (seq,ts_iso,incident_id,type,payload,prev_hash,hash)
+insert into public.crashright_audit_events (seq,ts_iso,incident_id,type,payload,prev_hash,hash)
 select ${genesis.seq}, ${quote(genesis.ts_iso)}, ${quote(genesis.incident_id)}, ${quote(genesis.type)}, ${quote(JSON.stringify(genesis.payload))}::jsonb, ${quote(genesis.prev_hash)}, ${quote(genesis.hash)}
-where not exists (select 1 from public.audit_events)
+where not exists (select 1 from public.crashright_audit_events)
 on conflict do nothing;
 `;
 

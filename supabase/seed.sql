@@ -2,7 +2,7 @@
 -- Run supabase/schema.sql first. Existing rows are preserved.
 -- Capability fields: PoC seed data — verify with hospital.
 
-insert into public.hospitals (id,name,lat,lon,segment,seed_notice) values
+insert into public.crashright_hospitals (id,name,lat,lon,segment,seed_notice) values
 ('aiims-bhubaneswar', 'AIIMS Bhubaneswar', 20.2286, 85.8289, 'Bhubaneswar', 'PoC seed data — verify with hospital'),
 ('capital-bhubaneswar', 'Capital Hospital Bhubaneswar', 20.266, 85.84, 'Bhubaneswar', 'PoC seed data — verify with hospital'),
 ('kims-bhubaneswar', 'KIMS Bhubaneswar', 20.244, 85.785, 'Bhubaneswar', 'PoC seed data — verify with hospital'),
@@ -13,7 +13,7 @@ insert into public.hospitals (id,name,lat,lon,segment,seed_notice) values
 ('tangi-chc', 'Tangi Community Health Centre', 20.15, 85.55, 'Tangi', 'PoC seed data — verify with hospital')
 on conflict (id) do nothing;
 
-insert into public.hospital_capabilities (hospital_id,service,status,verifier,verified_at,ttl_minutes) values
+insert into public.crashright_hospital_capabilities (hospital_id,service,status,verifier,verified_at,ttl_minutes) values
 ('aiims-bhubaneswar', 'CT', 'available', 'seed', now() - interval '3600 seconds', 240),
 ('aiims-bhubaneswar', 'Neurosurgery', 'unavailable', 'seed', now() - interval '17280 seconds', 1440),
 ('aiims-bhubaneswar', 'Orthopaedics', 'available', 'seed', now() - interval '17280 seconds', 1440),
@@ -81,7 +81,7 @@ insert into public.hospital_capabilities (hospital_id,service,status,verifier,ve
 on conflict (hospital_id,service) do nothing;
 
 -- Insert a deterministic genesis only when the audit table is completely empty.
-insert into public.audit_events (seq,ts_iso,incident_id,type,payload,prev_hash,hash)
+insert into public.crashright_audit_events (seq,ts_iso,incident_id,type,payload,prev_hash,hash)
 select 1, '2026-01-01T00:00:00.000Z', 'SYSTEM', 'system_seeded', '{"hospitals":8,"capability_notice":"PoC seed data — verify with hospital","store":"supabase"}'::jsonb, '0000000000000000000000000000000000000000000000000000000000000000', 'a59f7c91ab2fd05f23443d2b82c2b3ac8649e4fc1432ee75a533ad037045b5bd'
-where not exists (select 1 from public.audit_events)
+where not exists (select 1 from public.crashright_audit_events)
 on conflict do nothing;

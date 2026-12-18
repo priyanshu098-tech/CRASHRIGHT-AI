@@ -127,11 +127,11 @@ async function ensureSupabaseSeed(): Promise<void> {
   if (!globalStore.__crashrightSeedPromise) {
     globalStore.__crashrightSeedPromise = (async () => {
       const client = getSupabaseAdmin();
-      const hospitalCount = await client.from("hospitals").select("id", { count: "exact", head: true });
+      const hospitalCount = await client.from("crashright_hospitals").select("id", { count: "exact", head: true });
       if (hospitalCount.error) throw new Error(hospitalCount.error.message);
       if ((hospitalCount.count ?? 0) === 0) {
         const hospitals = createSeedHospitals();
-        const hospitalInsert = await client.from("hospitals").insert(hospitals.map((hospital) => ({
+        const hospitalInsert = await client.from("crashright_hospitals").insert(hospitals.map((hospital) => ({
           id: hospital.id,
           name: hospital.name,
           lat: hospital.lat,
@@ -140,14 +140,14 @@ async function ensureSupabaseSeed(): Promise<void> {
           seed_notice: hospital.seed_notice,
         })));
         if (hospitalInsert.error) throw new Error(hospitalInsert.error.message);
-        const capabilityInsert = await client.from("hospital_capabilities").insert(capabilityRows(hospitals));
+        const capabilityInsert = await client.from("crashright_hospital_capabilities").insert(capabilityRows(hospitals));
         if (capabilityInsert.error) throw new Error(capabilityInsert.error.message);
       }
-      const auditCount = await client.from("audit_events").select("seq", { count: "exact", head: true });
+      const auditCount = await client.from("crashright_audit_events").select("seq", { count: "exact", head: true });
       if (auditCount.error) throw new Error(auditCount.error.message);
       if ((auditCount.count ?? 0) === 0) {
         const genesis = genesisEvent(Date.now(), "supabase");
-        const auditInsert = await client.from("audit_events").insert(genesis);
+        const auditInsert = await client.from("crashright_audit_events").insert(genesis);
         if (auditInsert.error) throw new Error(auditInsert.error.message);
       }
     })().catch((error: unknown) => {
@@ -208,9 +208,9 @@ function fromIncidentRow(row: IncidentRow): Incident {
 export async function listHospitals(): Promise<Hospital[]> {
   return withStore(async () => {
     const client = getSupabaseAdmin();
-    const hospitalResult = await client.from("hospitals").select("id,name,lat,lon,segment,seed_notice");
+    const hospitalResult = await client.from("crashright_hospitals").select("id,name,lat,lon,segment,seed_notice");
     if (hospitalResult.error) throw new Error(hospitalResult.error.message);
-    const capabilityResult = await client.from("hospital_capabilities").select("hospital_id,service,status,verifier,verified_at,ttl_minutes");
+    const capabilityResult = await client.from("crashright_hospital_capabilities").select("hospital_id,service,status,verifier,verified_at,ttl_minutes");
     if (capabilityResult.error) throw new Error(capabilityResult.error.message);
     const rows = (hospitalResult.data ?? []) as HospitalRow[];
     const caps = (capabilityResult.data ?? []) as CapabilityRow[];
@@ -246,7 +246,7 @@ export async function listHospitals(): Promise<Hospital[]> {
 
 export async function insertIncident(incident: Incident): Promise<void> {
   return withStore(async () => {
-    const result = await getSupabaseAdmin().from("incidents").insert(toIncidentRow(incident));
+    const result = await getSupabaseAdmin().from("crashright_incidents").insert(toIncidentRow(incident));
     if (result.error) throw new Error(result.error.message);
     memoryState().incidents.set(incident.incident_id, clone(incident));
   }, () => {
@@ -256,7 +256,7 @@ export async function insertIncident(incident: Incident): Promise<void> {
 
 export async function updateIncident(incident: Incident): Promise<void> {
   return withStore(async () => {
-    const result = await getSupabaseAdmin().from("incidents").upsert(toIncidentRow(incident));
+    const result = await getSupabaseAdmin().from("crashright_incidents").upsert(toIncidentRow(incident));
     if (result.error) throw new Error(result.error.message);
     memoryState().incidents.set(incident.incident_id, clone(incident));
   }, () => {
@@ -266,7 +266,7 @@ export async function updateIncident(incident: Incident): Promise<void> {
 
 export async function getIncident(incidentId: string): Promise<Incident | null> {
   return withStore(async () => {
-    const result = await getSupabaseAdmin().from("incidents").select("*").eq("incident_id", incidentId).maybeSingle();
+    const result = await getSupabaseAdmin().from("crashright_incidents").select("*").eq("incident_id", incidentId).maybeSingle();
     if (result.error) throw new Error(result.error.message);
     const incident = result.data ? fromIncidentRow(result.data as IncidentRow) : null;
     if (incident) memoryState().incidents.set(incident.incident_id, clone(incident));
@@ -279,7 +279,7 @@ export async function getIncident(incidentId: string): Promise<Incident | null> 
 
 export async function updateCapability(hospitalId: string, capability: HospitalCapability): Promise<void> {
   return withStore(async () => {
-    const result = await getSupabaseAdmin().from("hospital_capabilities").upsert({
+    const result = await getSupabaseAdmin().from("crashright_hospital_capabilities").upsert({
       hospital_id: hospitalId,
       service: capability.service,
       status: capability.status,
@@ -305,7 +305,7 @@ export async function appendAuditEvent(
 ): Promise<AuditEvent> {
   return withStore(async () => {
     const client = getSupabaseAdmin();
-    const latestResult = await client.from("audit_events").select("*").order("seq", { ascending: false }).limit(1).maybeSingle();
+    const latestResult = await client.from("crashright_audit_events").select("*").order("seq", { ascending: false }).limit(1).maybeSingle();
     if (latestResult.error) throw new Error(latestResult.error.message);
     const latest = latestResult.data as AuditRow | null;
     const event = buildAuditEvent(
@@ -316,11 +316,11 @@ export async function appendAuditEvent(
       payload,
       latest ? latest.hash : GENESIS_HASH,
     );
-    const insertResult = await client.from("audit_events").insert(event);
+    const insertResult = await client.from("crashright_audit_events").insert(event);
     if (insertResult.error) throw new Error(insertResult.error.message);
     // Mirror the committed chain when possible so a later outage can continue
     // from the same incident and hash state in memory.
-    const mirror = await client.from("audit_events").select("*").order("seq", { ascending: true });
+    const mirror = await client.from("crashright_audit_events").select("*").order("seq", { ascending: true });
     if (!mirror.error) memoryState().audit = ((mirror.data ?? []) as AuditRow[]).map((row) => ({ ...row, seq: Number(row.seq) }));
     return event;
   }, () => {
@@ -341,7 +341,7 @@ export async function appendAuditEvent(
 
 export async function listAuditEvents(): Promise<AuditEvent[]> {
   return withStore(async () => {
-    const result = await getSupabaseAdmin().from("audit_events").select("*").order("seq", { ascending: true });
+    const result = await getSupabaseAdmin().from("crashright_audit_events").select("*").order("seq", { ascending: true });
     if (result.error) throw new Error(result.error.message);
     const events = ((result.data ?? []) as AuditRow[]).map((row) => ({ ...row, seq: Number(row.seq) }));
     memoryState().audit = clone(events);
@@ -356,7 +356,7 @@ export async function getHandoff(incidentId: string): Promise<Incident["handoff"
 
 export async function saveSimulationRun(result: SimulationResult): Promise<number | null> {
   return withStore(async () => {
-    const insert = await getSupabaseAdmin().from("simulation_runs").insert({ seed: result.seed, cases: result.cases, result }).select("id").single();
+    const insert = await getSupabaseAdmin().from("crashright_simulation_runs").insert({ seed: result.seed, cases: result.cases, result }).select("id").single();
     if (insert.error) throw new Error(insert.error.message);
     return Number(insert.data.id);
   }, () => {

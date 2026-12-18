@@ -23,7 +23,7 @@ The Arena session branch is fixed. Work is committed and pushed only to this bra
 | Commit hash | [UPDATE AFTER COMMIT] |
 | Live Vercel URL | [PENDING DEPLOYMENT] |
 | Deployed smoke tests | [PENDING DEPLOYMENT] |
-| Supabase migration/seed | Not submitted; connected project reported database and REST UNHEALTHY and SQL reads timed out |
+| Supabase migration/seed | `crashright_prefixed_poc_schema` applied; 8 hospitals, 64 capabilities, 1 genesis; RLS enabled on all five tables; append-only trigger present; original public table columns unchanged |
 
 ### Resolved QA finding
 
@@ -89,7 +89,7 @@ These are synthetic heuristic surrogates, not clinical or operational effectiven
 
 ## Limitations and failed optional checks
 
-- The connected Supabase project `grggqbvhzztnssrvvlhv` reported DB and REST UNHEALTHY. SQL collision/read checks failed with connection timeout. No migration or seed call was submitted, so no Supabase change is claimed. Apply `supabase/schema.sql` and `supabase/seed.sql` when the project is healthy, then configure server environment variables.
+- Supabase project `grggqbvhzztnssrvvlhv` now has the migration `crashright_prefixed_poc_schema` and verified seed: 8 hospitals, 64 capabilities, and one genesis event. Collision-safe `public.crashright_*` names preserve an unrelated existing `public.hospitals` table. The initial isolated-schema migration was rejected because the connected role lacked permission to set `pgrst.db_schemas`; its transaction rolled back, and no isolated schema was created. RLS is enabled and no anonymous/authenticated policies are created; the trigger is not protection against a table owner. Live application-to-REST verification still requires server environment configuration and deployment.
 - Playwright browser installation failed because `cdn.playwright.dev` reset the TLS connection. No product screenshot is claimed; `docs/ui-schematic.svg` is explicitly labelled as a schematic. Deep links received HTTP 200 in local smoke checks, and their underlying API workflow was exercised directly, but automated browser animation capture remains untested.
 - Memory fallback is ephemeral and can vary across serverless instances.
 - Supabase audit append uses a PoC read-then-insert sequence. Concurrent production writers require transactional serialization.
