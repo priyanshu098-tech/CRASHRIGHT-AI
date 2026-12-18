@@ -1,0 +1,66 @@
+{
+  "started_at": "2026-12-18T19:42:36.236Z",
+  "actions": [
+    {
+      "action": "intake_ready",
+      "at": "2026-12-18T19:42:38.651Z"
+    },
+    {
+      "action": "intake_created",
+      "at": "2026-12-18T19:42:44.042Z"
+    },
+    {
+      "action": "initial_rank",
+      "at": "2026-12-18T19:42:47.627Z"
+    },
+    {
+      "action": "initial_recommendation_visible",
+      "at": "2026-12-18T19:42:49.948Z"
+    },
+    {
+      "action": "ct_expired_reranked",
+      "at": "2026-12-18T19:42:53.202Z"
+    },
+    {
+      "action": "flipped_recommendation_visible",
+      "at": "2026-12-18T19:42:57.174Z"
+    },
+    {
+      "action": "destination_confirmed",
+      "at": "2026-12-18T19:43:00.457Z"
+    },
+    {
+      "action": "handoff_visible",
+      "at": "2026-12-18T19:43:06.919Z"
+    },
+    {
+      "action": "audit_valid",
+      "at": "2026-12-18T19:43:10.431Z"
+    },
+    {
+      "action": "simulation_visible",
+      "at": "2026-12-18T19:43:49.077Z"
+    },
+    {
+      "action": "evidence_visible",
+      "at": "2026-12-18T19:43:53.287Z"
+    }
+  ],
+  "ranks": [
+    {
+      "stage": "initial",
+      "recommended": "aiims-bhubaneswar",
+      "travel_source": "fallback"
+    },
+    {
+      "stage": "after_ct_expiry",
+      "recommended": "kims-bhubaneswar",
+      "travel_source": "fallback"
+    }
+  ],
+  "intake_status": 201,
+  "confirmation_status": 201,
+  "handoff_url": "http://localhost:3000/handoff/CR-c64ac37e-302b-41c7-b61c-f5e6173259b9",
+  "completed_at": "2026-12-18T19:43:53.287Z",
+  "video": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/crashright-concise-flow.webm"
+}

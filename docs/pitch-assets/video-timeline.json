@@ -1,0 +1,185 @@
+{
+  "total_seconds": 119.86,
+  "scenes": [
+    {
+      "id": "01-title",
+      "audio": "01-title.wav",
+      "text": "CRASHRIGHT AI is a decision-support prototype for NH-sixteen secondary transfers. It ranks hospitals by travel, capability mismatch, and stale-record penalty. A human dispatcher always makes the final decision.",
+      "audio_seconds": 12.47,
+      "start": 0.0,
+      "duration": 12.87,
+      "audio_start": 0.15
+    },
+    {
+      "id": "02-problem",
+      "audio": "02-problem.wav",
+      "text": "The trap: nearest does not mean capable. Across Bhubaneswar, Cuttack, Khordha, and Tangi, the destination must be decided before departure, avoiding an unplanned secondary transfer.",
+      "audio_seconds": 12.29,
+      "start": 12.87,
+      "duration": 12.69,
+      "audio_start": 13.02
+    },
+    {
+      "id": "03-intake",
+      "audio": "03-intake.wav",
+      "text": "Web three-tap, numeric SMS simulation, and operator intake preserve unknowns. The classifier proposes needs and missing evidence, not a diagnosis. Overrides need reasons; handoff and audit avoid patient identity fields.",
+      "audio_seconds": 16.29,
+      "start": 25.56,
+      "duration": 16.69,
+      "audio_start": 25.71
+    },
+    {
+      "id": "04-stale",
+      "audio": "04-stale.wav",
+      "text": "In this local product build, AIIMS Bhubaneswar ranks first. When synthetic CT expires, KIMS Bhubaneswar ranks first. The dispatcher confirms, creating a handoff and hash-chained audit events.",
+      "audio_seconds": 12.64,
+      "start": 42.25,
+      "duration": 13.04,
+      "audio_start": 42.4
+    },
+    {
+      "id": "05-model",
+      "audio": "05-model.wav",
+      "text": "Cost is travel plus mismatch plus staleness. Sixty minutes is an assumption. The unstable-input flag prefers fresh Trauma Bay and Blood Bank, not proof of clinical readiness. Every TTL needs an owner.",
+      "audio_seconds": 11.33,
+      "start": 55.29,
+      "duration": 11.73,
+      "audio_start": 55.44
+    },
+    {
+      "id": "06-simulation",
+      "audio": "06-simulation.wav",
+      "text": "Seed one-oh-eight, one hundred simulated cases: ninety-eight point two one percent mismatch avoidance, twelve point eight two minutes additional average travel, and zero assumed Golden Hour violations. This is not clinical validation.",
+      "audio_seconds": 16.32,
+      "start": 67.02,
+      "duration": 16.72,
+      "audio_start": 67.17
+    },
+    {
+      "id": "07-adoption",
+      "audio": "07-adoption.wav",
+      "text": "Thirty tests pass. Pilot with a 108 control room, State EMS, and district partners on an existing laptop. Costs are assumptions; permissions are required, and staff, travel, and legal work remain unpriced.",
+      "audio_seconds": 15.21,
+      "start": 83.74,
+      "duration": 15.61,
+      "audio_start": 83.89
+    },
+    {
+      "id": "08-ask",
+      "audio": "08-ask.wav",
+      "text": "Our ask: a pilot control room or PWD-NHAI division, medical-director sign-off, and capability verification. Replicate by corridor and review local language before considering HMIS integration. Decision support, not a diagnosis. ER team to assess on arrival.",
+      "audio_seconds": 19.71,
+      "start": 99.35,
+      "duration": 20.51,
+      "audio_start": 99.5
+    }
+  ],
+  "segments": [
+    {
+      "scene": "01-title",
+      "kind": "image",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/video-work/00-title-disclosed.png",
+      "duration": 12.87
+    },
+    {
+      "scene": "02-problem",
+      "kind": "image",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/rendered/slide-02.png",
+      "duration": 12.69
+    },
+    {
+      "scene": "03-intake",
+      "kind": "raw",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/crashright-concise-flow.webm",
+      "duration": 10.0,
+      "start": 2.0,
+      "title": "03 / INTAKE + CLASSIFY"
+    },
+    {
+      "scene": "03-intake",
+      "kind": "image",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/video-work/card-classified.png",
+      "duration": 3.0
+    },
+    {
+      "scene": "03-intake",
+      "kind": "image",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/rendered/slide-03.png",
+      "duration": 3.69
+    },
+    {
+      "scene": "04-stale",
+      "kind": "image",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/video-work/card-before.png",
+      "duration": 3.0
+    },
+    {
+      "scene": "04-stale",
+      "kind": "image",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/video-work/card-after.png",
+      "duration": 3.2
+    },
+    {
+      "scene": "04-stale",
+      "kind": "image",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/video-work/card-handoff.png",
+      "duration": 2.6
+    },
+    {
+      "scene": "04-stale",
+      "kind": "image",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/video-work/card-audit.png",
+      "duration": 2.6
+    },
+    {
+      "scene": "04-stale",
+      "kind": "image",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/rendered/slide-04.png",
+      "duration": 1.64
+    },
+    {
+      "scene": "05-model",
+      "kind": "image",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/rendered/slide-05.png",
+      "duration": 11.73
+    },
+    {
+      "scene": "06-simulation",
+      "kind": "image",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/rendered/slide-06.png",
+      "duration": 12.0
+    },
+    {
+      "scene": "06-simulation",
+      "kind": "image",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/video-work/card-simulation.png",
+      "duration": 4.72
+    },
+    {
+      "scene": "07-adoption",
+      "kind": "image",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/rendered/slide-07.png",
+      "duration": 5.5
+    },
+    {
+      "scene": "07-adoption",
+      "kind": "image",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/rendered/slide-08.png",
+      "duration": 10.11
+    },
+    {
+      "scene": "08-ask",
+      "kind": "image",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/rendered/slide-10.png",
+      "duration": 10.0
+    },
+    {
+      "scene": "08-ask",
+      "kind": "image",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/rendered/slide-09.png",
+      "duration": 10.51
+    }
+  ],
+  "disclosure": "PRODUCT FOOTAGE: LOCAL BUILD  \u2022  DEPLOYED BROWSER CAPTURE BLOCKED IN SANDBOX",
+  "narration": "English TTS; leading/trailing silence trimmed; 1.12x tempo; loudness normalized; optional mov_text captions"
+}

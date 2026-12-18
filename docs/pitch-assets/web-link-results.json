@@ -1,0 +1,52 @@
+{
+  "observed_on": "2026-12-18",
+  "method": "Arena fetch_page independent web retrieval; this is not an incognito Chromium test and the tool did not expose HTTP status codes.",
+  "incognito_browser_result": "See incognito-link-results.json: 0 loaded and 14 failed in fresh sandboxed Chromium contexts. Those failures are not represented as passes or as proof that deployment is down.",
+  "targets": [
+    {
+      "url": "https://crashright-ai.vercel.app",
+      "fetch_result": "success",
+      "content_observed": "CRASHRIGHT AI — NH-16 Dispatch Decision Support; product home and links rendered as text.",
+      "dynamic_completion_verified": false
+    },
+    {
+      "url": "https://github.com/priyanshu098-tech/CRASHRIGHT-AI",
+      "fetch_result": "success",
+      "content_observed": "Public CRASHRIGHT AI repository README retrieved.",
+      "dynamic_completion_verified": false
+    },
+    {
+      "url": "https://crashright-ai.vercel.app/dispatcher",
+      "fetch_result": "success",
+      "content_observed": "Dispatcher decision cockpit retrieved in its initial Waiting state.",
+      "dynamic_completion_verified": false
+    },
+    {
+      "url": "https://crashright-ai.vercel.app/dispatcher?demo=staleFlip",
+      "fetch_result": "success",
+      "content_observed": "Dispatcher cockpit retrieved with 'Guided stale-flip running'; fetched text did not prove expiry, rerank, confirmation, or handoff completion.",
+      "dynamic_completion_verified": false
+    },
+    {
+      "url": "https://crashright-ai.vercel.app/simulation?demo=run",
+      "fetch_result": "success",
+      "content_observed": "Simulation page retrieved with generating-status text; separate /api/simulate?seed=108&cases=100 retrieval returned 100 cases and the documented simulated metrics.",
+      "dynamic_completion_verified": "API result verified; browser auto-run completion not verified"
+    },
+    {
+      "url": "https://crashright-ai.vercel.app/audit?demo=show",
+      "fetch_result": "success",
+      "content_observed": "Audit page retrieved with recomputing-status text; separate /api/audit retrieval reported chain_valid=true, first_bad_seq=null, and 12 verified events in that snapshot.",
+      "dynamic_completion_verified": "Public API snapshot verified; browser auto-run completion not verified",
+      "attribution_boundary": "The 12 public events are not attributed to this session's interactive guided workflow and are not end-to-end interaction proof."
+    },
+    {
+      "url": "https://crashright-ai.vercel.app/evidence",
+      "fetch_result": "success",
+      "content_observed": "Evidence ledger, safety panel, assumptions, unverified publication gates, and judge attacks retrieved.",
+      "dynamic_completion_verified": false
+    }
+  ],
+  "state_caution": "Hospital capabilities are synthetic and TTL states are time-dependent. The public hospital snapshot contained expired synthetic fields; AIIMS CT was still available in that snapshot. Do not represent the deployed guided flow as completing a clean stale-flip/handoff run. Re-verification and current-state review are required before a live judging session.",
+  "conclusion": "All seven unique hyperlink targets were reachable through independent web content retrieval. Fresh incognito browser verification and guided deployed end-to-end completion remain unverified."
+}

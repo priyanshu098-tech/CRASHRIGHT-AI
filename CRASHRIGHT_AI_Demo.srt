@@ -1,0 +1,31 @@
+1
+00:00:00,150 --> 00:00:12,620
+CRASHRIGHT AI is a decision-support prototype for NH-sixteen secondary transfers. It ranks hospitals by travel, capability mismatch, and stale-record penalty. A human dispatcher always makes the final decision.
+
+2
+00:00:13,020 --> 00:00:25,310
+The trap: nearest does not mean capable. Across Bhubaneswar, Cuttack, Khordha, and Tangi, the destination must be decided before departure, avoiding an unplanned secondary transfer.
+
+3
+00:00:25,710 --> 00:00:42,000
+Web three-tap, numeric SMS simulation, and operator intake preserve unknowns. The classifier proposes needs and missing evidence, not a diagnosis. Overrides need reasons; handoff and audit avoid patient identity fields.
+
+4
+00:00:42,400 --> 00:00:55,040
+In this local product build, AIIMS Bhubaneswar ranks first. When synthetic CT expires, KIMS Bhubaneswar ranks first. The dispatcher confirms, creating a handoff and hash-chained audit events.
+
+5
+00:00:55,440 --> 00:01:06,770
+Cost is travel plus mismatch plus staleness. Sixty minutes is an assumption. The unstable-input flag prefers fresh Trauma Bay and Blood Bank, not proof of clinical readiness. Every TTL needs an owner.
+
+6
+00:01:07,170 --> 00:01:23,490
+Seed one-oh-eight, one hundred simulated cases: ninety-eight point two one percent mismatch avoidance, twelve point eight two minutes additional average travel, and zero assumed Golden Hour violations. This is not clinical validation.
+
+7
+00:01:23,890 --> 00:01:39,100
+Thirty tests pass. Pilot with a 108 control room, State EMS, and district partners on an existing laptop. Costs are assumptions; permissions are required, and staff, travel, and legal work remain unpriced.
+
+8
+00:01:39,500 --> 00:01:59,210
+Our ask: a pilot control room or PWD-NHAI division, medical-director sign-off, and capability verification. Replicate by corridor and review local language before considering HMIS integration. Decision support, not a diagnosis. ER team to assess on arrival.

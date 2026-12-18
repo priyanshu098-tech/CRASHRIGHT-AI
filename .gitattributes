@@ -1,0 +1,9 @@
+# Preserve generated submission artifacts as binary files on GitHub.
+*.mp4 binary
+*.pptx binary
+*.pdf binary
+*.zip binary
+*.png binary
+*.webm binary
+*.wav binary
+*.mp3 binary

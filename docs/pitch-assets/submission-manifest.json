@@ -1,0 +1,136 @@
+{
+  "generated_utc": "2026-12-18T20:26:23.062354+00:00",
+  "files": [
+    {
+      "file": "CRASHRIGHT_AI_Demo.mp4",
+      "bytes": 4201299,
+      "sha256": "98a9eda37df502d42e3c7661396a5bc88afe1f0e7e76c56b025ee4ad1a83772f"
+    },
+    {
+      "file": "CRASHRIGHT_AI_Demo.srt",
+      "bytes": 1968,
+      "sha256": "dfaa50f58c4f93ecf3ed116d5d755704ccb8fa430ebc8c77a1bf50177d4eec20"
+    },
+    {
+      "file": "CRASHRIGHT_AI_Demo_Male_Indian.mp4",
+      "bytes": 4183894,
+      "sha256": "4933c60d66ebb3226b1cacd55afbbe5ce6bc7436d02b5a1b65dbcc40f780df64"
+    },
+    {
+      "file": "CRASHRIGHT_AI_Demo_Male_Indian.srt",
+      "bytes": 1968,
+      "sha256": "b5f4fd9f2f4db1f92d6ee20a7d37b464498a6fc4a74fb702c3b6d5da8b9e47e2"
+    },
+    {
+      "file": "CRASHRIGHT_AI_Pitch_Deck.pdf",
+      "bytes": 171533,
+      "sha256": "7dac1aa96d6153b482979f91cf7ee69e5173138a9d75528c46157ae6d442c4ba"
+    },
+    {
+      "file": "CRASHRIGHT_AI_Pitch_Deck.pptx",
+      "bytes": 139794,
+      "sha256": "4714a49b02272dc2e05cd5c78b6a2b16acbd5223d99c7ea26d6802f81a9b6496"
+    },
+    {
+      "file": "CRASHRIGHT_AI_QR_Codes.png",
+      "bytes": 103647,
+      "sha256": "be52ba0cdfa87ed83a9b68686dc579dd704a783ccf396c707b1ac40f44956e7e"
+    },
+    {
+      "file": "docs/pitch-assets/capture-report.json",
+      "bytes": 66383,
+      "sha256": "7e171056b82a9772b1a1c0eb47e6ab5c4828ce0dd91c1a90b7bbebe403c998a9"
+    },
+    {
+      "file": "docs/pitch-assets/concise-record-report.json",
+      "bytes": 1585,
+      "sha256": "cfdec7d6b669fb965fc8082b06e4fed7fd79605c3272edc361cba0557be7d34a"
+    },
+    {
+      "file": "docs/pitch-assets/deck-links.json",
+      "bytes": 1535,
+      "sha256": "c9c4d9e9a7ff9f71dea6f6c818223348701bc3b805eeba03b653e8405872a2b9"
+    },
+    {
+      "file": "docs/pitch-assets/incognito-link-results.json",
+      "bytes": 6443,
+      "sha256": "e4b89f8e0392890d895a54680ba126c25725cb4cff8fe5f7fd9568df8229e385"
+    },
+    {
+      "file": "docs/pitch-assets/qr-manifest.json",
+      "bytes": 1669,
+      "sha256": "8060052f9c08bbf04c5307f4faf792af99743561693d155396440feb11fdf8cb"
+    },
+    {
+      "file": "docs/pitch-assets/qr/audit.png",
+      "bytes": 2691,
+      "sha256": "7749eb26a8e6a20e7d94b1cb281658967d004555a2a3b92f9e380ecff017bff1"
+    },
+    {
+      "file": "docs/pitch-assets/qr/dispatcher.png",
+      "bytes": 2700,
+      "sha256": "0c8b3d645dd5b4250d7f6007b361d938014dd74bab061dfb86ee890e8e759da6"
+    },
+    {
+      "file": "docs/pitch-assets/qr/evidence.png",
+      "bytes": 2226,
+      "sha256": "5aef0deb0fe2f01467e38c70e7ad1042f9519a7f704f9c7bfe38cd243fe56638"
+    },
+    {
+      "file": "docs/pitch-assets/qr/guided-stale-flip.png",
+      "bytes": 2694,
+      "sha256": "a8952882c80d8bf10fa54bef9d5e7a4e40f00bde899243f58de54a40f1cc35a1"
+    },
+    {
+      "file": "docs/pitch-assets/qr/repository.png",
+      "bytes": 2669,
+      "sha256": "eeaafb2382ff9b71da3b3972911ad22c2caf0d41af291bafdfbe327735cc22a2"
+    },
+    {
+      "file": "docs/pitch-assets/qr/root.png",
+      "bytes": 2220,
+      "sha256": "8e1064bf4b7559f8756114fabd75db26833dc6b799e992c0e205a7da5fd31e72"
+    },
+    {
+      "file": "docs/pitch-assets/qr/simulation.png",
+      "bytes": 2654,
+      "sha256": "16339ff0972ef5c631c4dc864e2fa34f63badeaae35a25054aa9ae975cb55fd0"
+    },
+    {
+      "file": "docs/pitch-assets/validation-report-male-indian.json",
+      "bytes": 26148,
+      "sha256": "2345e428bc974983a69e8b62cbfc95850064bb4dbfdc2ef6de28afba4e0781cb"
+    },
+    {
+      "file": "docs/pitch-assets/video-timeline-male-indian.json",
+      "bytes": 6643,
+      "sha256": "c8871a064d4340abc8dbb5d7dd372a7079a3f15aef2ac5421eab2633a69b8e3d"
+    },
+    {
+      "file": "docs/pitch-assets/video-timeline.json",
+      "bytes": 6511,
+      "sha256": "add1aecf93a3efc90f1356bfd0db24a5258ef7e97c442b880944bcc5a8cd437b"
+    },
+    {
+      "file": "docs/pitch-assets/web-link-results.json",
+      "bytes": 3339,
+      "sha256": "272907f9b1e439e5da1a3cfa4cd6e53f005327348f721c749820b23d08554ce8"
+    },
+    {
+      "file": "scripts/build_pitch_deck.py",
+      "bytes": 52020,
+      "sha256": "9f4a7085ad04348ee715eeaf0604365f311a8a151587d4935f6facafa4a787b8"
+    },
+    {
+      "file": "scripts/build_pitch_video.py",
+      "bytes": 16463,
+      "sha256": "b22eaf44508e275720a3f231fc58e2bca001adeb2067dd56e57276fe65e62d02"
+    },
+    {
+      "file": "scripts/validate_submission.py",
+      "bytes": 29294,
+      "sha256": "09469fc1964edc93b055e4b008c5a9c433177d5492381c208d2c6cd42bfc3b29"
+    }
+  ],
+  "male_indian_video_added": true
+}

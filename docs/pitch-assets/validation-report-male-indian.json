@@ -1,0 +1,1037 @@
+{
+  "generated_utc": "2026-12-18T20:25:47.672656+00:00",
+  "status": "pass",
+  "summary": {
+    "checks": 124,
+    "passed": 122,
+    "warnings": 2,
+    "failures": 0
+  },
+  "media": {
+    "planned_seconds": 118.825,
+    "container_seconds": 118.83,
+    "frame_count": 3565,
+    "mean_volume_db": -16.7,
+    "peak_volume_db": -1.4,
+    "audio_correlation": [
+      {
+        "scene": "01-title",
+        "start_seconds": 0.65,
+        "correlation": 0.99988
+      },
+      {
+        "scene": "02-problem",
+        "start_seconds": 15.725,
+        "correlation": 0.99997
+      },
+      {
+        "scene": "03-intake",
+        "start_seconds": 27.847,
+        "correlation": 0.99978
+      },
+      {
+        "scene": "04-stale",
+        "start_seconds": 43.262,
+        "correlation": 0.99999
+      },
+      {
+        "scene": "05-model",
+        "start_seconds": 56.122,
+        "correlation": 0.99992
+      },
+      {
+        "scene": "06-simulation",
+        "start_seconds": 71.892,
+        "correlation": 0.9999
+      },
+      {
+        "scene": "07-adoption",
+        "start_seconds": 87.02,
+        "correlation": 0.99982
+      },
+      {
+        "scene": "08-ask",
+        "start_seconds": 101.101,
+        "correlation": 0.99994
+      }
+    ]
+  },
+  "visual_review": [
+    "docs/pitch-assets/deck-contact-sheet-final.png",
+    "docs/pitch-assets/video-contact-sheet-male-indian.png",
+    "docs/pitch-assets/video-segment-contact-sheet-male-indian.png",
+    "docs/pitch-assets/review-male-indian/first-frame.png",
+    "docs/pitch-assets/review-male-indian/raw-ui-midpoint.png"
+  ],
+  "external_verification": "Independent web retrieval reached all seven targets; incognito Chromium and guided deployed completion remain unverified.",
+  "checks": [
+    {
+      "name": "exists CRASHRIGHT_AI_Pitch_Deck.pptx",
+      "status": "pass",
+      "details": 139794
+    },
+    {
+      "name": "exists CRASHRIGHT_AI_Pitch_Deck.pdf",
+      "status": "pass",
+      "details": 171533
+    },
+    {
+      "name": "PPTX ZIP integrity",
+      "status": "pass",
+      "details": "No corrupt member"
+    },
+    {
+      "name": "PPTX slide count",
+      "status": "pass",
+      "details": 10
+    },
+    {
+      "name": "PPTX widescreen dimensions",
+      "status": "pass",
+      "details": [
+        12191999,
+        6858000
+      ]
+    },
+    {
+      "name": "slide 01 banner",
+      "status": "pass",
+      "details": "Exact current banner on slide"
+    },
+    {
+      "name": "slide 01 notes",
+      "status": "pass",
+      "details": 1040
+    },
+    {
+      "name": "slide 01 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "slide 01 link has visible label",
+      "status": "pass",
+      "details": "LIVE DEMO"
+    },
+    {
+      "name": "slide 01 link has visible label",
+      "status": "pass",
+      "details": "SOURCE REPO"
+    },
+    {
+      "name": "slide 02 banner",
+      "status": "pass",
+      "details": "Exact current banner on slide"
+    },
+    {
+      "name": "slide 02 notes",
+      "status": "pass",
+      "details": 1021
+    },
+    {
+      "name": "slide 02 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "slide 03 banner",
+      "status": "pass",
+      "details": "Exact current banner on slide"
+    },
+    {
+      "name": "slide 03 notes",
+      "status": "pass",
+      "details": 1279
+    },
+    {
+      "name": "slide 03 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "slide 04 banner",
+      "status": "pass",
+      "details": "Exact current banner on slide"
+    },
+    {
+      "name": "slide 04 notes",
+      "status": "pass",
+      "details": 1475
+    },
+    {
+      "name": "slide 04 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "slide 04 link has visible label",
+      "status": "pass",
+      "details": "COCKPIT"
+    },
+    {
+      "name": "slide 04 link has visible label",
+      "status": "pass",
+      "details": "STALE FLIP"
+    },
+    {
+      "name": "slide 04 link has visible label",
+      "status": "pass",
+      "details": "SIMULATION"
+    },
+    {
+      "name": "slide 04 link has visible label",
+      "status": "pass",
+      "details": "AUDIT"
+    },
+    {
+      "name": "slide 05 banner",
+      "status": "pass",
+      "details": "Exact current banner on slide"
+    },
+    {
+      "name": "slide 05 notes",
+      "status": "pass",
+      "details": 1741
+    },
+    {
+      "name": "slide 05 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "slide 06 banner",
+      "status": "pass",
+      "details": "Exact current banner on slide"
+    },
+    {
+      "name": "slide 06 notes",
+      "status": "pass",
+      "details": 1253
+    },
+    {
+      "name": "slide 06 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "slide 07 banner",
+      "status": "pass",
+      "details": "Exact current banner on slide"
+    },
+    {
+      "name": "slide 07 notes",
+      "status": "pass",
+      "details": 1206
+    },
+    {
+      "name": "slide 07 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "slide 07 link has visible label",
+      "status": "pass",
+      "details": "EVIDENCE"
+    },
+    {
+      "name": "slide 08 banner",
+      "status": "pass",
+      "details": "Exact current banner on slide"
+    },
+    {
+      "name": "slide 08 notes",
+      "status": "pass",
+      "details": 1217
+    },
+    {
+      "name": "slide 08 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "slide 09 banner",
+      "status": "pass",
+      "details": "Exact current banner on slide"
+    },
+    {
+      "name": "slide 09 notes",
+      "status": "pass",
+      "details": 1304
+    },
+    {
+      "name": "slide 09 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "slide 09 link has visible label",
+      "status": "pass",
+      "details": "LIVE"
+    },
+    {
+      "name": "slide 09 link has visible label",
+      "status": "pass",
+      "details": "REPO"
+    },
+    {
+      "name": "slide 09 link has visible label",
+      "status": "pass",
+      "details": "SIMULATION"
+    },
+    {
+      "name": "slide 09 link has visible label",
+      "status": "pass",
+      "details": "AUDIT"
+    },
+    {
+      "name": "slide 09 link has visible label",
+      "status": "pass",
+      "details": "EVIDENCE LEDGER"
+    },
+    {
+      "name": "slide 10 banner",
+      "status": "pass",
+      "details": "Exact current banner on slide"
+    },
+    {
+      "name": "slide 10 notes",
+      "status": "pass",
+      "details": 1435
+    },
+    {
+      "name": "slide 10 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "slide 10 link has visible label",
+      "status": "pass",
+      "details": "LIVE DEMO"
+    },
+    {
+      "name": "slide 10 link has visible label",
+      "status": "pass",
+      "details": "SOURCE REPO"
+    },
+    {
+      "name": "PPTX logical hyperlink count",
+      "status": "pass",
+      "details": 14
+    },
+    {
+      "name": "PPTX required targets",
+      "status": "pass",
+      "details": [
+        "https://crashright-ai.vercel.app",
+        "https://crashright-ai.vercel.app/audit?demo=show",
+        "https://crashright-ai.vercel.app/dispatcher",
+        "https://crashright-ai.vercel.app/dispatcher?demo=staleFlip",
+        "https://crashright-ai.vercel.app/evidence",
+        "https://crashright-ai.vercel.app/simulation?demo=run",
+        "https://github.com/priyanshu098-tech/CRASHRIGHT-AI"
+      ]
+    },
+    {
+      "name": "PPTX links match builder manifest",
+      "status": "pass",
+      "details": {
+        "actual": 14,
+        "manifest": 14
+      }
+    },
+    {
+      "name": "Exact implemented formula in deck",
+      "status": "pass",
+      "details": "Slide 5 uses source-equivalent capped sum"
+    },
+    {
+      "name": "No obsolete beta/gamma formula",
+      "status": "pass",
+      "details": "Removed non-parameter notation"
+    },
+    {
+      "name": "Deck layout warnings",
+      "status": "pass",
+      "details": "Builder warning list is empty; visual review recorded separately"
+    },
+    {
+      "name": "PDF page count",
+      "status": "pass",
+      "details": 10
+    },
+    {
+      "name": "PDF page 01 banner",
+      "status": "pass",
+      "details": "Exact current banner in extracted PDF text"
+    },
+    {
+      "name": "PDF page 01 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "PDF page 02 banner",
+      "status": "pass",
+      "details": "Exact current banner in extracted PDF text"
+    },
+    {
+      "name": "PDF page 02 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "PDF page 03 banner",
+      "status": "pass",
+      "details": "Exact current banner in extracted PDF text"
+    },
+    {
+      "name": "PDF page 03 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "PDF page 04 banner",
+      "status": "pass",
+      "details": "Exact current banner in extracted PDF text"
+    },
+    {
+      "name": "PDF page 04 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "PDF page 05 banner",
+      "status": "pass",
+      "details": "Exact current banner in extracted PDF text"
+    },
+    {
+      "name": "PDF page 05 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "PDF page 06 banner",
+      "status": "pass",
+      "details": "Exact current banner in extracted PDF text"
+    },
+    {
+      "name": "PDF page 06 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "PDF page 07 banner",
+      "status": "pass",
+      "details": "Exact current banner in extracted PDF text"
+    },
+    {
+      "name": "PDF page 07 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "PDF page 08 banner",
+      "status": "pass",
+      "details": "Exact current banner in extracted PDF text"
+    },
+    {
+      "name": "PDF page 08 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "PDF page 09 banner",
+      "status": "pass",
+      "details": "Exact current banner in extracted PDF text"
+    },
+    {
+      "name": "PDF page 09 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "PDF page 10 banner",
+      "status": "pass",
+      "details": "Exact current banner in extracted PDF text"
+    },
+    {
+      "name": "PDF page 10 no fill-in placeholder",
+      "status": "pass",
+      "details": "No empty submission fields"
+    },
+    {
+      "name": "PDF hyperlink count",
+      "status": "pass",
+      "details": 14
+    },
+    {
+      "name": "PDF required targets",
+      "status": "pass",
+      "details": [
+        "https://crashright-ai.vercel.app",
+        "https://crashright-ai.vercel.app/audit?demo=show",
+        "https://crashright-ai.vercel.app/dispatcher",
+        "https://crashright-ai.vercel.app/dispatcher?demo=staleFlip",
+        "https://crashright-ai.vercel.app/evidence",
+        "https://crashright-ai.vercel.app/simulation?demo=run",
+        "https://github.com/priyanshu098-tech/CRASHRIGHT-AI"
+      ]
+    },
+    {
+      "name": "PDF and PPTX link placements match",
+      "status": "pass",
+      "details": "Same slide/target pairs"
+    },
+    {
+      "name": "PDF safety metadata",
+      "status": "pass",
+      "details": "Decision support. Not a diagnosis. ER team to assess on arrival. Synthetic PoC capabilities; simulated benchmark; guided deployed workflow unverified."
+    },
+    {
+      "name": "Final rendered slide count",
+      "status": "pass",
+      "details": 10
+    },
+    {
+      "name": "QR payload decoding",
+      "status": "pass",
+      "details": [
+        {
+          "file": "docs/pitch-assets/qr/root.png",
+          "expected": "https://crashright-ai.vercel.app",
+          "decoded": "https://crashright-ai.vercel.app",
+          "pass": true
+        },
+        {
+          "file": "docs/pitch-assets/qr/dispatcher.png",
+          "expected": "https://crashright-ai.vercel.app/dispatcher",
+          "decoded": "https://crashright-ai.vercel.app/dispatcher",
+          "pass": true
+        },
+        {
+          "file": "docs/pitch-assets/qr/guided-stale-flip.png",
+          "expected": "https://crashright-ai.vercel.app/dispatcher?demo=staleFlip",
+          "decoded": "https://crashright-ai.vercel.app/dispatcher?demo=staleFlip",
+          "pass": true
+        },
+        {
+          "file": "docs/pitch-assets/qr/simulation.png",
+          "expected": "https://crashright-ai.vercel.app/simulation?demo=run",
+          "decoded": "https://crashright-ai.vercel.app/simulation?demo=run",
+          "pass": true
+        },
+        {
+          "file": "docs/pitch-assets/qr/audit.png",
+          "expected": "https://crashright-ai.vercel.app/audit?demo=show",
+          "decoded": "https://crashright-ai.vercel.app/audit?demo=show",
+          "pass": true
+        },
+        {
+          "file": "docs/pitch-assets/qr/evidence.png",
+          "expected": "https://crashright-ai.vercel.app/evidence",
+          "decoded": "https://crashright-ai.vercel.app/evidence",
+          "pass": true
+        },
+        {
+          "file": "docs/pitch-assets/qr/repository.png",
+          "expected": "https://github.com/priyanshu098-tech/CRASHRIGHT-AI",
+          "decoded": "https://github.com/priyanshu098-tech/CRASHRIGHT-AI",
+          "pass": true
+        },
+        {
+          "file": "docs/pitch-assets/qr-slide4.png",
+          "expected": "https://crashright-ai.vercel.app/dispatcher?demo=staleFlip",
+          "decoded": "https://crashright-ai.vercel.app/dispatcher?demo=staleFlip",
+          "pass": true
+        },
+        {
+          "file": "docs/pitch-assets/qr-slide9.png",
+          "expected": "https://crashright-ai.vercel.app",
+          "decoded": "https://crashright-ai.vercel.app",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "QR target coverage",
+      "status": "pass",
+      "details": [
+        "https://crashright-ai.vercel.app",
+        "https://crashright-ai.vercel.app/audit?demo=show",
+        "https://crashright-ai.vercel.app/dispatcher",
+        "https://crashright-ai.vercel.app/dispatcher?demo=staleFlip",
+        "https://crashright-ai.vercel.app/evidence",
+        "https://crashright-ai.vercel.app/simulation?demo=run",
+        "https://github.com/priyanshu098-tech/CRASHRIGHT-AI"
+      ]
+    },
+    {
+      "name": "QR sheet label fits: root",
+      "status": "pass",
+      "details": {
+        "size": 23,
+        "width": 242.0
+      }
+    },
+    {
+      "name": "QR sheet label fits: dispatcher",
+      "status": "pass",
+      "details": {
+        "size": 23,
+        "width": 243.0
+      }
+    },
+    {
+      "name": "QR sheet label fits: guided-stale-flip",
+      "status": "pass",
+      "details": {
+        "size": 23,
+        "width": 296.0
+      }
+    },
+    {
+      "name": "QR sheet label fits: simulation",
+      "status": "pass",
+      "details": {
+        "size": 23,
+        "width": 284.0
+      }
+    },
+    {
+      "name": "QR sheet label fits: audit",
+      "status": "pass",
+      "details": {
+        "size": 23,
+        "width": 242.0
+      }
+    },
+    {
+      "name": "QR sheet label fits: evidence",
+      "status": "pass",
+      "details": {
+        "size": 19,
+        "width": 295.0
+      }
+    },
+    {
+      "name": "QR sheet label fits: repository",
+      "status": "pass",
+      "details": {
+        "size": 23,
+        "width": 232.0
+      }
+    },
+    {
+      "name": "QR access sheet",
+      "status": "pass",
+      "details": "/tmp/crashright-male-qa/CRASHRIGHT_AI_QR_Codes.png"
+    },
+    {
+      "name": "Planned duration at most two minutes",
+      "status": "pass",
+      "details": 118.825
+    },
+    {
+      "name": "Container duration at most two minutes",
+      "status": "pass",
+      "details": 118.83
+    },
+    {
+      "name": "Container starts at zero",
+      "status": "pass",
+      "details": "start: 0.000000"
+    },
+    {
+      "name": "H.264 video",
+      "status": "pass",
+      "details": "Video: h264"
+    },
+    {
+      "name": "720p frame size",
+      "status": "pass",
+      "details": "1280x720"
+    },
+    {
+      "name": "30 fps",
+      "status": "pass",
+      "details": "30 fps"
+    },
+    {
+      "name": "BT.709 limited range",
+      "status": "pass",
+      "details": "yuv420p(tv, bt709"
+    },
+    {
+      "name": "AAC audio",
+      "status": "pass",
+      "details": "Audio: aac"
+    },
+    {
+      "name": "48 kHz mono audio",
+      "status": "pass",
+      "details": "48000 Hz, mono"
+    },
+    {
+      "name": "English subtitle stream",
+      "status": "pass",
+      "details": "(eng): Subtitle: mov_text"
+    },
+    {
+      "name": "mov_text captions",
+      "status": "pass",
+      "details": "Subtitle: mov_text"
+    },
+    {
+      "name": "Safety metadata",
+      "status": "pass",
+      "details": "Decision support. Not a diagnosis. ER team to assess on arrival."
+    },
+    {
+      "name": "Fast-start MP4",
+      "status": "pass",
+      "details": {
+        "moov": 36,
+        "mdat": 133326
+      }
+    },
+    {
+      "name": "Full audio/video decode",
+      "status": "pass",
+      "details": "No decoder errors"
+    },
+    {
+      "name": "Decoded frame count",
+      "status": "pass",
+      "details": {
+        "actual": 3565,
+        "expected": 3565
+      }
+    },
+    {
+      "name": "Embedded caption decode",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "Sidecar caption count",
+      "status": "pass",
+      "details": 8
+    },
+    {
+      "name": "Caption text and timeline alignment",
+      "status": "pass",
+      "details": [
+        {
+          "scene": "01-title",
+          "pass": true,
+          "start": 0.15,
+          "end": 14.825
+        },
+        {
+          "scene": "02-problem",
+          "pass": true,
+          "start": 15.225,
+          "end": 26.947
+        },
+        {
+          "scene": "03-intake",
+          "pass": true,
+          "start": 27.347,
+          "end": 42.362
+        },
+        {
+          "scene": "04-stale",
+          "pass": true,
+          "start": 42.762,
+          "end": 55.222
+        },
+        {
+          "scene": "05-model",
+          "pass": true,
+          "start": 55.622,
+          "end": 70.992
+        },
+        {
+          "scene": "06-simulation",
+          "pass": true,
+          "start": 71.392,
+          "end": 86.12
+        },
+        {
+          "scene": "07-adoption",
+          "pass": true,
+          "start": 86.52,
+          "end": 100.201
+        },
+        {
+          "scene": "08-ask",
+          "pass": true,
+          "start": 100.601,
+          "end": 118.175
+        }
+      ]
+    },
+    {
+      "name": "Embedded and sidecar captions match",
+      "status": "pass",
+      "details": {
+        "embedded": 8,
+        "sidecar": 8
+      }
+    },
+    {
+      "name": "Closing ER narration",
+      "status": "pass",
+      "details": "Our ask: a pilot control room or PWD-NHAI division, medical-director sign-off, and capability verification. Replicate by corridor and review local language before considering HMIS integration. Decision support, not a diagnosis. ER team to assess on arrival."
+    },
+    {
+      "name": "Narration loudness",
+      "status": "pass",
+      "details": {
+        "mean_db": -16.7,
+        "peak_db": -1.4
+      }
+    },
+    {
+      "name": "Independent expected audio mix",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "Final audio PCM decode",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "Audio/caption waveform sync",
+      "status": "pass",
+      "details": [
+        {
+          "scene": "01-title",
+          "start_seconds": 0.65,
+          "correlation": 0.99988
+        },
+        {
+          "scene": "02-problem",
+          "start_seconds": 15.725,
+          "correlation": 0.99997
+        },
+        {
+          "scene": "03-intake",
+          "start_seconds": 27.847,
+          "correlation": 0.99978
+        },
+        {
+          "scene": "04-stale",
+          "start_seconds": 43.262,
+          "correlation": 0.99999
+        },
+        {
+          "scene": "05-model",
+          "start_seconds": 56.122,
+          "correlation": 0.99992
+        },
+        {
+          "scene": "06-simulation",
+          "start_seconds": 71.892,
+          "correlation": 0.9999
+        },
+        {
+          "scene": "07-adoption",
+          "start_seconds": 87.02,
+          "correlation": 0.99982
+        },
+        {
+          "scene": "08-ask",
+          "start_seconds": 101.101,
+          "correlation": 0.99994
+        }
+      ]
+    },
+    {
+      "name": "extract segment",
+      "status": "pass",
+      "details": "17 requested frames"
+    },
+    {
+      "name": "extract segment count",
+      "status": "pass",
+      "details": {
+        "requested": 17,
+        "actual": 17
+      }
+    },
+    {
+      "name": "Segment midpoint scene order",
+      "status": "pass",
+      "details": [
+        {
+          "segment": 0,
+          "scene": "01-title",
+          "kind": "image",
+          "psnr_db": 29.107,
+          "pass": true
+        },
+        {
+          "segment": 1,
+          "scene": "02-problem",
+          "kind": "image",
+          "psnr_db": 31.656,
+          "pass": true
+        },
+        {
+          "segment": 2,
+          "scene": "03-intake",
+          "kind": "raw",
+          "luma_stddev": 28.703,
+          "pass": true,
+          "review": "Full-size raw UI frame inspected; legacy chrome masked and gray pillar removed"
+        },
+        {
+          "segment": 3,
+          "scene": "03-intake",
+          "kind": "image",
+          "psnr_db": 31.168,
+          "pass": true
+        },
+        {
+          "segment": 4,
+          "scene": "03-intake",
+          "kind": "image",
+          "psnr_db": 31.369,
+          "pass": true
+        },
+        {
+          "segment": 5,
+          "scene": "04-stale",
+          "kind": "image",
+          "psnr_db": 30.807,
+          "pass": true
+        },
+        {
+          "segment": 6,
+          "scene": "04-stale",
+          "kind": "image",
+          "psnr_db": 30.795,
+          "pass": true
+        },
+        {
+          "segment": 7,
+          "scene": "04-stale",
+          "kind": "image",
+          "psnr_db": 31.217,
+          "pass": true
+        },
+        {
+          "segment": 8,
+          "scene": "04-stale",
+          "kind": "image",
+          "psnr_db": 31.396,
+          "pass": true
+        },
+        {
+          "segment": 9,
+          "scene": "04-stale",
+          "kind": "image",
+          "psnr_db": 31.24,
+          "pass": true
+        },
+        {
+          "segment": 10,
+          "scene": "05-model",
+          "kind": "image",
+          "psnr_db": 30.304,
+          "pass": true
+        },
+        {
+          "segment": 11,
+          "scene": "06-simulation",
+          "kind": "image",
+          "psnr_db": 31.422,
+          "pass": true
+        },
+        {
+          "segment": 12,
+          "scene": "06-simulation",
+          "kind": "image",
+          "psnr_db": 31.239,
+          "pass": true
+        },
+        {
+          "segment": 13,
+          "scene": "07-adoption",
+          "kind": "image",
+          "psnr_db": 30.776,
+          "pass": true
+        },
+        {
+          "segment": 14,
+          "scene": "07-adoption",
+          "kind": "image",
+          "psnr_db": 30.35,
+          "pass": true
+        },
+        {
+          "segment": 15,
+          "scene": "08-ask",
+          "kind": "image",
+          "psnr_db": 31.186,
+          "pass": true
+        },
+        {
+          "segment": 16,
+          "scene": "08-ask",
+          "kind": "image",
+          "psnr_db": 31.738,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "extract sample",
+      "status": "pass",
+      "details": "16 requested frames"
+    },
+    {
+      "name": "extract sample count",
+      "status": "pass",
+      "details": {
+        "requested": 16,
+        "actual": 16
+      }
+    },
+    {
+      "name": "Visible first frame",
+      "status": "pass",
+      "details": {
+        "mean": [
+          11.028837890625,
+          20.1691015625,
+          26.099546440972222
+        ],
+        "stddev": [
+          34.34750277392643,
+          42.452029894476894,
+          41.788984878467154
+        ]
+      }
+    },
+    {
+      "name": "Independent web target retrieval",
+      "status": "pass",
+      "details": "All seven unique hyperlink targets were reachable through independent web content retrieval. Fresh incognito browser verification and guided deployed end-to-end completion remain unverified."
+    },
+    {
+      "name": "Incognito browser verification limitation",
+      "status": "warning",
+      "details": "Fresh-context Chromium recorded 0 loaded / 14 failed; see incognito-link-results.json. This is a sandbox verification limitation, not a passing result."
+    },
+    {
+      "name": "Guided deployed workflow limitation",
+      "status": "warning",
+      "details": "Local end-to-end evidence is verified; deployed guided stale-flip/confirmation/handoff completion is not verified. Public audit events are not interactive proof."
+    }
+  ],
+  "deliverable": "CRASHRIGHT_AI_Demo_Male_Indian.mp4",
+  "voice": "Selected masculine en-IN narration voice (voice-01), natural pacing"
+}

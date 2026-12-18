@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Activity, Braces, FlaskConical, LayoutDashboard, ShieldCheck } from "lucide-react";
+import { Activity, Braces, Download, FlaskConical, LayoutDashboard, ShieldCheck } from "lucide-react";
 import { useEffect, useState } from "react";
 import Heartbeat from "./Heartbeat";
 
@@ -12,6 +12,7 @@ const links = [
   { href: "/audit", label: "Audit", icon: Braces },
   { href: "/simulation", label: "Simulation", icon: FlaskConical },
   { href: "/evidence", label: "Evidence", icon: Activity },
+  { href: "/downloads", label: "Downloads", icon: Download },
 ];
 
 export default function CommandBar() {
