@@ -345,7 +345,9 @@ These high surrogate values are produced by the synthetic hospital set, corridor
 
 ## 7. Demo and pitch links
 
-- Live Vercel URL: **[INSERT LIVE VERCEL URL]**
+- Live Vercel URL: **https://crashright-ai.vercel.app**
+- Deployed application commit: `389950d4b096f0c75f1f19f1e61c7126e95911da`
+- Production deployment: `dpl_9yQvhnFff3iSvUXvxfAJtPTMW2hG`
 - Google Drive demo: **[INSERT GOOGLE DRIVE DEMO LINK]**
 - Pitch deck: **[INSERT PITCH DECK LINK]**
 - Release evidence and deployment status: `RELEASE_REPORT.md`
@@ -374,5 +376,3 @@ This is a labelled UI schematic, not a captured product screenshot. Replace it w
 
 Assistant-generated PoC code requires human engineering, medical, security, legal, and operational review before any external operational use.
 **[INSERT NAME AND ROLE AFTER REVIEW]**
-
-Assistant-generated PoC code requires human engineering, medical, security, legal, and operational review before any external operational use.
