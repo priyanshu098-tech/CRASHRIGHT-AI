@@ -1,0 +1,1380 @@
+{
+  "base": "http://localhost:3000",
+  "started_at": "2026-12-18T19:38:16.233Z",
+  "captures": [
+    {
+      "name": "00-intake",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/captures/00-intake.png",
+      "url": "http://localhost:3000/dispatcher?demo=intake",
+      "at": "2026-12-18T19:38:25.713Z"
+    },
+    {
+      "name": "00b-classified",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/captures/00b-classified.png",
+      "url": "http://localhost:3000/dispatcher?demo=intake",
+      "at": "2026-12-18T19:38:38.829Z"
+    },
+    {
+      "name": "01-dispatcher",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/captures/01-dispatcher.png",
+      "url": "http://localhost:3000/dispatcher?demo=intake",
+      "at": "2026-12-18T19:38:56.064Z"
+    },
+    {
+      "name": "01-dispatcher-full",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/captures/01-dispatcher-full.png",
+      "url": "http://localhost:3000/dispatcher?demo=intake",
+      "at": "2026-12-18T19:39:16.445Z"
+    },
+    {
+      "name": "02-stale-flip",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/captures/02-stale-flip.png",
+      "url": "http://localhost:3000/dispatcher?demo=intake",
+      "at": "2026-12-18T19:39:41.029Z"
+    },
+    {
+      "name": "02-stale-flip-full",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/captures/02-stale-flip-full.png",
+      "url": "http://localhost:3000/dispatcher?demo=intake",
+      "at": "2026-12-18T19:40:04.449Z"
+    },
+    {
+      "name": "02b-confirmation",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/captures/02b-confirmation.png",
+      "url": "http://localhost:3000/dispatcher?demo=intake",
+      "at": "2026-12-18T19:40:29.375Z"
+    },
+    {
+      "name": "03-handoff",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/captures/03-handoff.png",
+      "url": "http://localhost:3000/handoff/CR-494afe70-6d83-4177-aaa9-a2d4b34e583b",
+      "at": "2026-12-18T19:40:48.803Z"
+    },
+    {
+      "name": "03-handoff-full",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/captures/03-handoff-full.png",
+      "url": "http://localhost:3000/handoff/CR-494afe70-6d83-4177-aaa9-a2d4b34e583b",
+      "at": "2026-12-18T19:40:56.792Z"
+    },
+    {
+      "name": "04-audit",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/captures/04-audit.png",
+      "url": "http://localhost:3000/audit?demo=show",
+      "at": "2026-12-18T19:41:09.921Z"
+    },
+    {
+      "name": "05-simulation",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/captures/05-simulation.png",
+      "url": "http://localhost:3000/simulation?demo=run",
+      "at": "2026-12-18T19:41:24.164Z"
+    },
+    {
+      "name": "05b-simulation-chart",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/captures/05b-simulation-chart.png",
+      "url": "http://localhost:3000/simulation?demo=run",
+      "at": "2026-12-18T19:41:29.210Z"
+    },
+    {
+      "name": "06-evidence",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/captures/06-evidence.png",
+      "url": "http://localhost:3000/evidence",
+      "at": "2026-12-18T19:41:38.537Z"
+    },
+    {
+      "name": "06-evidence-full",
+      "path": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/captures/06-evidence-full.png",
+      "url": "http://localhost:3000/evidence",
+      "at": "2026-12-18T19:41:44.400Z"
+    }
+  ],
+  "ranks": [
+    {
+      "stage": "initial",
+      "status": 200,
+      "recommended": "aiims-bhubaneswar",
+      "travel_source": "fallback",
+      "ranked": 6,
+      "blocked": 2,
+      "raw": {
+        "incident_id": "CR-494afe70-6d83-4177-aaa9-a2d4b34e583b",
+        "generated_at": "2026-12-18T19:38:39.317Z",
+        "golden_hour_min": 60,
+        "golden_hour_assumption": "60 minutes is an ASSUMPTION for flagging only; it is not a clinical guarantee or automatic disqualification.",
+        "unstable": false,
+        "travel_source": "fallback",
+        "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+        "recommended_hospital_id": "aiims-bhubaneswar",
+        "ranked": [
+          {
+            "hospital_id": "aiims-bhubaneswar",
+            "hospital_name": "AIIMS Bhubaneswar",
+            "segment": "Bhubaneswar",
+            "lat": 20.2286,
+            "lon": 85.8289,
+            "distance_km": 0,
+            "travel_min": 0,
+            "travel_source": "fallback",
+            "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+            "mismatch_penalty": 0,
+            "staleness_penalty": 0,
+            "total_cost": 0,
+            "golden_hour_exceeded": false,
+            "capability_block": false,
+            "blocked": false,
+            "block_reason": null,
+            "stabilisation_capable": true,
+            "missing_high_count": 0,
+            "last_relevant_verified_at": "2026-12-18T18:38:00.553Z",
+            "flags": [],
+            "needs": [
+              {
+                "service": "CT",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T18:38:00.553Z",
+                "verifier": "seed",
+                "age_min": 60.65,
+                "ttl_minutes": 240,
+                "age_ratio": 0.2527,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              },
+              {
+                "service": "Orthopaedics",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T14:50:00.553Z",
+                "verifier": "seed",
+                "age_min": 288.65,
+                "ttl_minutes": 1440,
+                "age_ratio": 0.2004,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              },
+              {
+                "service": "TraumaBay",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T17:14:00.553Z",
+                "verifier": "seed",
+                "age_min": 144.65,
+                "ttl_minutes": 720,
+                "age_ratio": 0.2009,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              }
+            ]
+          },
+          {
+            "hospital_id": "kims-bhubaneswar",
+            "hospital_name": "KIMS Bhubaneswar",
+            "segment": "Bhubaneswar",
+            "lat": 20.244,
+            "lon": 85.785,
+            "distance_km": 4.89,
+            "travel_min": 8.8,
+            "travel_source": "fallback",
+            "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+            "mismatch_penalty": 0,
+            "staleness_penalty": 0,
+            "total_cost": 8.8,
+            "golden_hour_exceeded": false,
+            "capability_block": false,
+            "blocked": false,
+            "block_reason": null,
+            "stabilisation_capable": true,
+            "missing_high_count": 0,
+            "last_relevant_verified_at": "2026-12-18T18:50:00.553Z",
+            "flags": [],
+            "needs": [
+              {
+                "service": "CT",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T18:50:00.553Z",
+                "verifier": "seed",
+                "age_min": 48.65,
+                "ttl_minutes": 240,
+                "age_ratio": 0.2027,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              },
+              {
+                "service": "Orthopaedics",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T14:50:00.553Z",
+                "verifier": "seed",
+                "age_min": 288.65,
+                "ttl_minutes": 1440,
+                "age_ratio": 0.2004,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              },
+              {
+                "service": "TraumaBay",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T17:14:00.553Z",
+                "verifier": "seed",
+                "age_min": 144.65,
+                "ttl_minutes": 720,
+                "age_ratio": 0.2009,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              }
+            ]
+          },
+          {
+            "hospital_id": "sum-ultimate",
+            "hospital_name": "Sum Ultimate Medicare",
+            "segment": "Bhubaneswar",
+            "lat": 20.3,
+            "lon": 85.82,
+            "distance_km": 7.99,
+            "travel_min": 14.39,
+            "travel_source": "fallback",
+            "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+            "mismatch_penalty": 0,
+            "staleness_penalty": 0,
+            "total_cost": 14.39,
+            "golden_hour_exceeded": false,
+            "capability_block": false,
+            "blocked": false,
+            "block_reason": null,
+            "stabilisation_capable": true,
+            "missing_high_count": 0,
+            "last_relevant_verified_at": "2026-12-18T19:02:00.553Z",
+            "flags": [],
+            "needs": [
+              {
+                "service": "CT",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T19:02:00.553Z",
+                "verifier": "seed",
+                "age_min": 36.65,
+                "ttl_minutes": 240,
+                "age_ratio": 0.1527,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              },
+              {
+                "service": "Orthopaedics",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T16:02:00.553Z",
+                "verifier": "seed",
+                "age_min": 216.65,
+                "ttl_minutes": 1440,
+                "age_ratio": 0.1504,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              },
+              {
+                "service": "TraumaBay",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T17:50:00.553Z",
+                "verifier": "seed",
+                "age_min": 108.65,
+                "ttl_minutes": 720,
+                "age_ratio": 0.1509,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              }
+            ]
+          },
+          {
+            "hospital_id": "khordha-dhh",
+            "hospital_name": "Khordha District Headquarters Hospital",
+            "segment": "Khordha",
+            "lat": 20.183,
+            "lon": 85.616,
+            "distance_km": 22.79,
+            "travel_min": 41.02,
+            "travel_source": "fallback",
+            "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+            "mismatch_penalty": 0,
+            "staleness_penalty": 3.91,
+            "total_cost": 44.93,
+            "golden_hour_exceeded": false,
+            "capability_block": false,
+            "blocked": false,
+            "block_reason": null,
+            "stabilisation_capable": true,
+            "missing_high_count": 0,
+            "last_relevant_verified_at": "2026-12-18T17:14:00.553Z",
+            "flags": [],
+            "needs": [
+              {
+                "service": "CT",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T17:14:00.553Z",
+                "verifier": "seed",
+                "age_min": 144.65,
+                "ttl_minutes": 240,
+                "age_ratio": 0.6027,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 1.81,
+                "flags": []
+              },
+              {
+                "service": "Orthopaedics",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T14:50:00.553Z",
+                "verifier": "seed",
+                "age_min": 288.65,
+                "ttl_minutes": 1440,
+                "age_ratio": 0.2004,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              },
+              {
+                "service": "TraumaBay",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T11:14:00.553Z",
+                "verifier": "seed",
+                "age_min": 504.65,
+                "ttl_minutes": 720,
+                "age_ratio": 0.7009,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 2.1,
+                "flags": []
+              }
+            ]
+          },
+          {
+            "hospital_id": "scb-cuttack",
+            "hospital_name": "SCB Medical College Cuttack",
+            "segment": "Cuttack",
+            "lat": 20.465,
+            "lon": 85.883,
+            "distance_km": 26.88,
+            "travel_min": 48.39,
+            "travel_source": "fallback",
+            "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+            "mismatch_penalty": 0,
+            "staleness_penalty": 2.11,
+            "total_cost": 50.5,
+            "golden_hour_exceeded": false,
+            "capability_block": false,
+            "blocked": false,
+            "block_reason": null,
+            "stabilisation_capable": true,
+            "missing_high_count": 0,
+            "last_relevant_verified_at": "2026-12-18T17:14:00.553Z",
+            "flags": [],
+            "needs": [
+              {
+                "service": "CT",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T16:50:00.553Z",
+                "verifier": "seed",
+                "age_min": 168.65,
+                "ttl_minutes": 240,
+                "age_ratio": 0.7027,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 2.11,
+                "flags": []
+              },
+              {
+                "service": "Orthopaedics",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T14:50:00.553Z",
+                "verifier": "seed",
+                "age_min": 288.65,
+                "ttl_minutes": 1440,
+                "age_ratio": 0.2004,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              },
+              {
+                "service": "TraumaBay",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T17:14:00.553Z",
+                "verifier": "seed",
+                "age_min": 144.65,
+                "ttl_minutes": 720,
+                "age_ratio": 0.2009,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              }
+            ]
+          },
+          {
+            "hospital_id": "ashwini-cuttack",
+            "hospital_name": "Ashwini Hospital Cuttack",
+            "segment": "Cuttack",
+            "lat": 20.475,
+            "lon": 85.865,
+            "distance_km": 27.66,
+            "travel_min": 49.78,
+            "travel_source": "fallback",
+            "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+            "mismatch_penalty": 0,
+            "staleness_penalty": 2.71,
+            "total_cost": 52.49,
+            "golden_hour_exceeded": false,
+            "capability_block": false,
+            "blocked": false,
+            "block_reason": null,
+            "stabilisation_capable": false,
+            "missing_high_count": 0,
+            "last_relevant_verified_at": "2026-12-18T16:02:00.553Z",
+            "flags": [],
+            "needs": [
+              {
+                "service": "CT",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T16:02:00.553Z",
+                "verifier": "seed",
+                "age_min": 216.65,
+                "ttl_minutes": 240,
+                "age_ratio": 0.9027,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 2.71,
+                "flags": []
+              },
+              {
+                "service": "Orthopaedics",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T14:50:00.553Z",
+                "verifier": "seed",
+                "age_min": 288.65,
+                "ttl_minutes": 1440,
+                "age_ratio": 0.2004,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              },
+              {
+                "service": "TraumaBay",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T14:50:00.553Z",
+                "verifier": "seed",
+                "age_min": 288.65,
+                "ttl_minutes": 720,
+                "age_ratio": 0.4009,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              }
+            ]
+          }
+        ],
+        "blocked": [
+          {
+            "hospital_id": "capital-bhubaneswar",
+            "hospital_name": "Capital Hospital Bhubaneswar",
+            "segment": "Bhubaneswar",
+            "lat": 20.266,
+            "lon": 85.84,
+            "distance_km": 4.32,
+            "travel_min": 7.77,
+            "travel_source": "fallback",
+            "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+            "mismatch_penalty": 25,
+            "staleness_penalty": 14.2,
+            "total_cost": 46.97,
+            "golden_hour_exceeded": false,
+            "capability_block": true,
+            "blocked": true,
+            "block_reason": "blocked — only allowed if no alternative",
+            "stabilisation_capable": true,
+            "missing_high_count": 1,
+            "last_relevant_verified_at": "2026-12-18T14:38:00.553Z",
+            "flags": [
+              "capability record expired",
+              "critical capability missing",
+              "blocked — only allowed if no alternative"
+            ],
+            "needs": [
+              {
+                "service": "CT",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "expired",
+                "verified_at": "2026-12-18T14:38:00.553Z",
+                "verifier": "seed",
+                "age_min": 300.65,
+                "ttl_minutes": 240,
+                "age_ratio": 1.2527,
+                "mismatch_penalty": 25,
+                "staleness_penalty": 10,
+                "flags": [
+                  "capability record expired",
+                  "critical capability missing"
+                ]
+              },
+              {
+                "service": "Orthopaedics",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T04:02:00.553Z",
+                "verifier": "seed",
+                "age_min": 936.65,
+                "ttl_minutes": 1440,
+                "age_ratio": 0.6504,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 1.95,
+                "flags": []
+              },
+              {
+                "service": "TraumaBay",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T10:38:00.553Z",
+                "verifier": "seed",
+                "age_min": 540.65,
+                "ttl_minutes": 720,
+                "age_ratio": 0.7509,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 2.25,
+                "flags": []
+              }
+            ]
+          },
+          {
+            "hospital_id": "tangi-chc",
+            "hospital_name": "Tangi Community Health Centre",
+            "segment": "Tangi",
+            "lat": 20.15,
+            "lon": 85.55,
+            "distance_km": 30.39,
+            "travel_min": 54.7,
+            "travel_source": "fallback",
+            "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+            "mismatch_penalty": 43,
+            "staleness_penalty": 22.4,
+            "total_cost": 120.1,
+            "golden_hour_exceeded": false,
+            "capability_block": true,
+            "blocked": true,
+            "block_reason": "blocked — only allowed if no alternative",
+            "stabilisation_capable": false,
+            "missing_high_count": 2,
+            "last_relevant_verified_at": "2026-12-18T05:14:00.553Z",
+            "flags": [
+              "capability unknown (must verify)",
+              "capability record expired",
+              "critical capability missing",
+              "blocked — only allowed if no alternative"
+            ],
+            "needs": [
+              {
+                "service": "CT",
+                "strength": "HIGH",
+                "field_status": "unknown",
+                "effective_status": "unknown",
+                "verified_at": null,
+                "verifier": "seed",
+                "age_min": null,
+                "ttl_minutes": 240,
+                "age_ratio": null,
+                "mismatch_penalty": 18,
+                "staleness_penalty": 10,
+                "flags": [
+                  "capability unknown (must verify)"
+                ]
+              },
+              {
+                "service": "Orthopaedics",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T00:26:00.553Z",
+                "verifier": "seed",
+                "age_min": 1152.65,
+                "ttl_minutes": 1440,
+                "age_ratio": 0.8004,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 2.4,
+                "flags": []
+              },
+              {
+                "service": "TraumaBay",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "expired",
+                "verified_at": "2026-12-18T05:14:00.553Z",
+                "verifier": "seed",
+                "age_min": 864.65,
+                "ttl_minutes": 720,
+                "age_ratio": 1.2009,
+                "mismatch_penalty": 25,
+                "staleness_penalty": 10,
+                "flags": [
+                  "capability record expired",
+                  "critical capability missing"
+                ]
+              }
+            ]
+          }
+        ],
+        "needs_snapshot": [
+          {
+            "service": "CT",
+            "strength": "HIGH",
+            "reason": "Car/jeep high-energy mechanism",
+            "missing_evidence": []
+          },
+          {
+            "service": "Orthopaedics",
+            "strength": "HIGH",
+            "reason": "High-energy vehicle mechanism",
+            "missing_evidence": []
+          },
+          {
+            "service": "TraumaBay",
+            "strength": "HIGH",
+            "reason": "High-energy vehicle mechanism",
+            "missing_evidence": []
+          }
+        ],
+        "banner": "Decision support. Not a diagnosis. ER team to assess on arrival."
+      }
+    },
+    {
+      "stage": "after_ct_expiry",
+      "status": 200,
+      "recommended": "kims-bhubaneswar",
+      "travel_source": "fallback",
+      "ranked": 5,
+      "blocked": 3,
+      "raw": {
+        "incident_id": "CR-494afe70-6d83-4177-aaa9-a2d4b34e583b",
+        "generated_at": "2026-12-18T19:39:17.998Z",
+        "golden_hour_min": 60,
+        "golden_hour_assumption": "60 minutes is an ASSUMPTION for flagging only; it is not a clinical guarantee or automatic disqualification.",
+        "unstable": false,
+        "travel_source": "fallback",
+        "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+        "recommended_hospital_id": "kims-bhubaneswar",
+        "ranked": [
+          {
+            "hospital_id": "kims-bhubaneswar",
+            "hospital_name": "KIMS Bhubaneswar",
+            "segment": "Bhubaneswar",
+            "lat": 20.244,
+            "lon": 85.785,
+            "distance_km": 4.89,
+            "travel_min": 8.8,
+            "travel_source": "fallback",
+            "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+            "mismatch_penalty": 0,
+            "staleness_penalty": 0,
+            "total_cost": 8.8,
+            "golden_hour_exceeded": false,
+            "capability_block": false,
+            "blocked": false,
+            "block_reason": null,
+            "stabilisation_capable": true,
+            "missing_high_count": 0,
+            "last_relevant_verified_at": "2026-12-18T18:50:00.553Z",
+            "flags": [],
+            "needs": [
+              {
+                "service": "CT",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T18:50:00.553Z",
+                "verifier": "seed",
+                "age_min": 49.29,
+                "ttl_minutes": 240,
+                "age_ratio": 0.2054,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              },
+              {
+                "service": "Orthopaedics",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T14:50:00.553Z",
+                "verifier": "seed",
+                "age_min": 289.29,
+                "ttl_minutes": 1440,
+                "age_ratio": 0.2009,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              },
+              {
+                "service": "TraumaBay",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T17:14:00.553Z",
+                "verifier": "seed",
+                "age_min": 145.29,
+                "ttl_minutes": 720,
+                "age_ratio": 0.2018,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              }
+            ]
+          },
+          {
+            "hospital_id": "sum-ultimate",
+            "hospital_name": "Sum Ultimate Medicare",
+            "segment": "Bhubaneswar",
+            "lat": 20.3,
+            "lon": 85.82,
+            "distance_km": 7.99,
+            "travel_min": 14.39,
+            "travel_source": "fallback",
+            "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+            "mismatch_penalty": 0,
+            "staleness_penalty": 0,
+            "total_cost": 14.39,
+            "golden_hour_exceeded": false,
+            "capability_block": false,
+            "blocked": false,
+            "block_reason": null,
+            "stabilisation_capable": true,
+            "missing_high_count": 0,
+            "last_relevant_verified_at": "2026-12-18T19:02:00.553Z",
+            "flags": [],
+            "needs": [
+              {
+                "service": "CT",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T19:02:00.553Z",
+                "verifier": "seed",
+                "age_min": 37.29,
+                "ttl_minutes": 240,
+                "age_ratio": 0.1554,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              },
+              {
+                "service": "Orthopaedics",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T16:02:00.553Z",
+                "verifier": "seed",
+                "age_min": 217.29,
+                "ttl_minutes": 1440,
+                "age_ratio": 0.1509,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              },
+              {
+                "service": "TraumaBay",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T17:50:00.553Z",
+                "verifier": "seed",
+                "age_min": 109.29,
+                "ttl_minutes": 720,
+                "age_ratio": 0.1518,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              }
+            ]
+          },
+          {
+            "hospital_id": "khordha-dhh",
+            "hospital_name": "Khordha District Headquarters Hospital",
+            "segment": "Khordha",
+            "lat": 20.183,
+            "lon": 85.616,
+            "distance_km": 22.79,
+            "travel_min": 41.02,
+            "travel_source": "fallback",
+            "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+            "mismatch_penalty": 0,
+            "staleness_penalty": 3.92,
+            "total_cost": 44.94,
+            "golden_hour_exceeded": false,
+            "capability_block": false,
+            "blocked": false,
+            "block_reason": null,
+            "stabilisation_capable": true,
+            "missing_high_count": 0,
+            "last_relevant_verified_at": "2026-12-18T17:14:00.553Z",
+            "flags": [],
+            "needs": [
+              {
+                "service": "CT",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T17:14:00.553Z",
+                "verifier": "seed",
+                "age_min": 145.29,
+                "ttl_minutes": 240,
+                "age_ratio": 0.6054,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 1.82,
+                "flags": []
+              },
+              {
+                "service": "Orthopaedics",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T14:50:00.553Z",
+                "verifier": "seed",
+                "age_min": 289.29,
+                "ttl_minutes": 1440,
+                "age_ratio": 0.2009,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              },
+              {
+                "service": "TraumaBay",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T11:14:00.553Z",
+                "verifier": "seed",
+                "age_min": 505.29,
+                "ttl_minutes": 720,
+                "age_ratio": 0.7018,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 2.11,
+                "flags": []
+              }
+            ]
+          },
+          {
+            "hospital_id": "scb-cuttack",
+            "hospital_name": "SCB Medical College Cuttack",
+            "segment": "Cuttack",
+            "lat": 20.465,
+            "lon": 85.883,
+            "distance_km": 26.88,
+            "travel_min": 48.39,
+            "travel_source": "fallback",
+            "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+            "mismatch_penalty": 0,
+            "staleness_penalty": 2.12,
+            "total_cost": 50.51,
+            "golden_hour_exceeded": false,
+            "capability_block": false,
+            "blocked": false,
+            "block_reason": null,
+            "stabilisation_capable": true,
+            "missing_high_count": 0,
+            "last_relevant_verified_at": "2026-12-18T17:14:00.553Z",
+            "flags": [],
+            "needs": [
+              {
+                "service": "CT",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T16:50:00.553Z",
+                "verifier": "seed",
+                "age_min": 169.29,
+                "ttl_minutes": 240,
+                "age_ratio": 0.7054,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 2.12,
+                "flags": []
+              },
+              {
+                "service": "Orthopaedics",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T14:50:00.553Z",
+                "verifier": "seed",
+                "age_min": 289.29,
+                "ttl_minutes": 1440,
+                "age_ratio": 0.2009,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              },
+              {
+                "service": "TraumaBay",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T17:14:00.553Z",
+                "verifier": "seed",
+                "age_min": 145.29,
+                "ttl_minutes": 720,
+                "age_ratio": 0.2018,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              }
+            ]
+          },
+          {
+            "hospital_id": "ashwini-cuttack",
+            "hospital_name": "Ashwini Hospital Cuttack",
+            "segment": "Cuttack",
+            "lat": 20.475,
+            "lon": 85.865,
+            "distance_km": 27.66,
+            "travel_min": 49.78,
+            "travel_source": "fallback",
+            "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+            "mismatch_penalty": 0,
+            "staleness_penalty": 2.72,
+            "total_cost": 52.5,
+            "golden_hour_exceeded": false,
+            "capability_block": false,
+            "blocked": false,
+            "block_reason": null,
+            "stabilisation_capable": false,
+            "missing_high_count": 0,
+            "last_relevant_verified_at": "2026-12-18T16:02:00.553Z",
+            "flags": [],
+            "needs": [
+              {
+                "service": "CT",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T16:02:00.553Z",
+                "verifier": "seed",
+                "age_min": 217.29,
+                "ttl_minutes": 240,
+                "age_ratio": 0.9054,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 2.72,
+                "flags": []
+              },
+              {
+                "service": "Orthopaedics",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T14:50:00.553Z",
+                "verifier": "seed",
+                "age_min": 289.29,
+                "ttl_minutes": 1440,
+                "age_ratio": 0.2009,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              },
+              {
+                "service": "TraumaBay",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T14:50:00.553Z",
+                "verifier": "seed",
+                "age_min": 289.29,
+                "ttl_minutes": 720,
+                "age_ratio": 0.4018,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              }
+            ]
+          }
+        ],
+        "blocked": [
+          {
+            "hospital_id": "aiims-bhubaneswar",
+            "hospital_name": "AIIMS Bhubaneswar",
+            "segment": "Bhubaneswar",
+            "lat": 20.2286,
+            "lon": 85.8289,
+            "distance_km": 0,
+            "travel_min": 0,
+            "travel_source": "fallback",
+            "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+            "mismatch_penalty": 25,
+            "staleness_penalty": 10,
+            "total_cost": 35,
+            "golden_hour_exceeded": false,
+            "capability_block": true,
+            "blocked": true,
+            "block_reason": "blocked — only allowed if no alternative",
+            "stabilisation_capable": true,
+            "missing_high_count": 1,
+            "last_relevant_verified_at": "2026-12-18T17:14:00.553Z",
+            "flags": [
+              "capability record expired",
+              "critical capability missing",
+              "blocked — only allowed if no alternative"
+            ],
+            "needs": [
+              {
+                "service": "CT",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "expired",
+                "verified_at": "2026-12-18T15:38:17.883Z",
+                "verifier": "seed",
+                "age_min": 241,
+                "ttl_minutes": 240,
+                "age_ratio": 1.0042,
+                "mismatch_penalty": 25,
+                "staleness_penalty": 10,
+                "flags": [
+                  "capability record expired",
+                  "critical capability missing"
+                ]
+              },
+              {
+                "service": "Orthopaedics",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T14:50:00.553Z",
+                "verifier": "seed",
+                "age_min": 289.29,
+                "ttl_minutes": 1440,
+                "age_ratio": 0.2009,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              },
+              {
+                "service": "TraumaBay",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T17:14:00.553Z",
+                "verifier": "seed",
+                "age_min": 145.29,
+                "ttl_minutes": 720,
+                "age_ratio": 0.2018,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 0,
+                "flags": []
+              }
+            ]
+          },
+          {
+            "hospital_id": "capital-bhubaneswar",
+            "hospital_name": "Capital Hospital Bhubaneswar",
+            "segment": "Bhubaneswar",
+            "lat": 20.266,
+            "lon": 85.84,
+            "distance_km": 4.32,
+            "travel_min": 7.77,
+            "travel_source": "fallback",
+            "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+            "mismatch_penalty": 25,
+            "staleness_penalty": 14.21,
+            "total_cost": 46.98,
+            "golden_hour_exceeded": false,
+            "capability_block": true,
+            "blocked": true,
+            "block_reason": "blocked — only allowed if no alternative",
+            "stabilisation_capable": true,
+            "missing_high_count": 1,
+            "last_relevant_verified_at": "2026-12-18T14:38:00.553Z",
+            "flags": [
+              "capability record expired",
+              "critical capability missing",
+              "blocked — only allowed if no alternative"
+            ],
+            "needs": [
+              {
+                "service": "CT",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "expired",
+                "verified_at": "2026-12-18T14:38:00.553Z",
+                "verifier": "seed",
+                "age_min": 301.29,
+                "ttl_minutes": 240,
+                "age_ratio": 1.2554,
+                "mismatch_penalty": 25,
+                "staleness_penalty": 10,
+                "flags": [
+                  "capability record expired",
+                  "critical capability missing"
+                ]
+              },
+              {
+                "service": "Orthopaedics",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T04:02:00.553Z",
+                "verifier": "seed",
+                "age_min": 937.29,
+                "ttl_minutes": 1440,
+                "age_ratio": 0.6509,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 1.95,
+                "flags": []
+              },
+              {
+                "service": "TraumaBay",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T10:38:00.553Z",
+                "verifier": "seed",
+                "age_min": 541.29,
+                "ttl_minutes": 720,
+                "age_ratio": 0.7518,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 2.26,
+                "flags": []
+              }
+            ]
+          },
+          {
+            "hospital_id": "tangi-chc",
+            "hospital_name": "Tangi Community Health Centre",
+            "segment": "Tangi",
+            "lat": 20.15,
+            "lon": 85.55,
+            "distance_km": 30.39,
+            "travel_min": 54.7,
+            "travel_source": "fallback",
+            "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+            "mismatch_penalty": 43,
+            "staleness_penalty": 22.4,
+            "total_cost": 120.1,
+            "golden_hour_exceeded": false,
+            "capability_block": true,
+            "blocked": true,
+            "block_reason": "blocked — only allowed if no alternative",
+            "stabilisation_capable": false,
+            "missing_high_count": 2,
+            "last_relevant_verified_at": "2026-12-18T05:14:00.553Z",
+            "flags": [
+              "capability unknown (must verify)",
+              "capability record expired",
+              "critical capability missing",
+              "blocked — only allowed if no alternative"
+            ],
+            "needs": [
+              {
+                "service": "CT",
+                "strength": "HIGH",
+                "field_status": "unknown",
+                "effective_status": "unknown",
+                "verified_at": null,
+                "verifier": "seed",
+                "age_min": null,
+                "ttl_minutes": 240,
+                "age_ratio": null,
+                "mismatch_penalty": 18,
+                "staleness_penalty": 10,
+                "flags": [
+                  "capability unknown (must verify)"
+                ]
+              },
+              {
+                "service": "Orthopaedics",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "available",
+                "verified_at": "2026-12-18T00:26:00.553Z",
+                "verifier": "seed",
+                "age_min": 1153.29,
+                "ttl_minutes": 1440,
+                "age_ratio": 0.8009,
+                "mismatch_penalty": 0,
+                "staleness_penalty": 2.4,
+                "flags": []
+              },
+              {
+                "service": "TraumaBay",
+                "strength": "HIGH",
+                "field_status": "available",
+                "effective_status": "expired",
+                "verified_at": "2026-12-18T05:14:00.553Z",
+                "verifier": "seed",
+                "age_min": 865.29,
+                "ttl_minutes": 720,
+                "age_ratio": 1.2018,
+                "mismatch_penalty": 25,
+                "staleness_penalty": 10,
+                "flags": [
+                  "capability record expired",
+                  "critical capability missing"
+                ]
+              }
+            ]
+          }
+        ],
+        "needs_snapshot": [
+          {
+            "service": "CT",
+            "strength": "HIGH",
+            "reason": "Car/jeep high-energy mechanism",
+            "missing_evidence": []
+          },
+          {
+            "service": "Orthopaedics",
+            "strength": "HIGH",
+            "reason": "High-energy vehicle mechanism",
+            "missing_evidence": []
+          },
+          {
+            "service": "TraumaBay",
+            "strength": "HIGH",
+            "reason": "High-energy vehicle mechanism",
+            "missing_evidence": []
+          }
+        ],
+        "banner": "Decision support. Not a diagnosis. ER team to assess on arrival."
+      }
+    }
+  ],
+  "errors": [],
+  "intake_status": 201,
+  "intake": {
+    "incident_id": "CR-494afe70-6d83-4177-aaa9-a2d4b34e583b",
+    "needs": [
+      {
+        "service": "CT",
+        "strength": "HIGH",
+        "reason": "Car/jeep high-energy mechanism",
+        "missing_evidence": []
+      },
+      {
+        "service": "Orthopaedics",
+        "strength": "HIGH",
+        "reason": "High-energy vehicle mechanism",
+        "missing_evidence": []
+      },
+      {
+        "service": "TraumaBay",
+        "strength": "HIGH",
+        "reason": "High-energy vehicle mechanism",
+        "missing_evidence": []
+      }
+    ],
+    "missing_evidence": [],
+    "mass_casualty": false,
+    "banner": "Decision support. Not a diagnosis. ER team to assess on arrival."
+  },
+  "confirmation_status": 201,
+  "confirmation": {
+    "incident_id": "CR-494afe70-6d83-4177-aaa9-a2d4b34e583b",
+    "generated_at": "2026-12-18T19:40:09.359Z",
+    "banner": "Decision support. Not a diagnosis. ER team to assess on arrival.",
+    "source": "web",
+    "incident": {
+      "created_at": "2026-12-18T19:38:25.788Z",
+      "mechanism": "car_jeep",
+      "critical": {
+        "responding": true,
+        "heavy_bleeding": false,
+        "trapped": false,
+        "fire": false,
+        "none": false
+      },
+      "injured_count": 1,
+      "age_band": "adult",
+      "helmet_status": "unknown",
+      "location": {
+        "landmark": "AIIMS geographic seed — synthetic demo origin",
+        "lat": 20.2286,
+        "lon": 85.8289
+      },
+      "mass_casualty": false
+    },
+    "needs": [
+      {
+        "service": "CT",
+        "strength": "HIGH",
+        "reason": "Car/jeep high-energy mechanism",
+        "missing_evidence": []
+      },
+      {
+        "service": "Orthopaedics",
+        "strength": "HIGH",
+        "reason": "High-energy vehicle mechanism",
+        "missing_evidence": []
+      },
+      {
+        "service": "TraumaBay",
+        "strength": "HIGH",
+        "reason": "High-energy vehicle mechanism",
+        "missing_evidence": []
+      }
+    ],
+    "missing_evidence": [],
+    "destination": {
+      "hospital_id": "kims-bhubaneswar",
+      "hospital_name": "KIMS Bhubaneswar",
+      "segment": "Bhubaneswar",
+      "travel_min": 8.8,
+      "travel_source": "fallback",
+      "travel_label": "Estimated PoC fallback — haversine × 1.35 at 45 km/h; not live traffic",
+      "total_cost": 8.8,
+      "flags": []
+    },
+    "confirmation": {
+      "status": "confirmed",
+      "override_reason": null,
+      "confirmed_at": "2026-12-18T19:40:09.359Z",
+      "dispatcher_attestation": "Responsible dispatcher confirmed this destination in the PoC interface; operational identity and authorisation are not implemented."
+    },
+    "pre_arrival_actions": [
+      "ER team to assess on arrival.",
+      "Verify probable capability needs and current capability directly with the receiving team.",
+      "Communicate every missing-evidence flag and the mass-casualty flag when present.",
+      "If a Golden Hour exceeded flag is present, prepare transfer coordination under local protocol."
+    ],
+    "privacy_notice": "Random incident ID only. No patient names, phone numbers, photos, or plate numbers are intended or required.",
+    "audit_seq": 7
+  },
+  "handoff_url": "http://localhost:3000/handoff/CR-494afe70-6d83-4177-aaa9-a2d4b34e583b",
+  "audit_badge": "APPEND-ONLY / SHA-256\n\nHash-chain inspector\n\nGenesis prev_hash = 64 zeros · canonical sorted JSON · no precise location in audit payloads\n\nVerify chain\nFilter by random incident ID\nApply filter\nVALID\n8 EVENTS VERIFIED · GLOBAL CHAIN\nSEQ\tUTC TIMESTAMP\tINCIDENT\tTYPE\tPAYLOAD · NO PII INTENDED\tPREV HASH\tHASH / COPY\n\n1\n\t2026-12-18T19:38:00.553Z\tSYSTEM\tSYSTEM_SEEDED\t\n{\"hospitals\":8,\"capability_notice\":\"PoC seed data — verify with hospital\",\"store\":\"memory\"}\n\t0000000000…00000000\t\n8b3900e44c…de9f5ca3\n\n\n2\n\t2026-12-18T19:38:06.936Z\tCR-457f8616-5c71-46b6-aa44-7d293a7f1893\tINTAKE_CREATED\t\n{\"source\":\"web\",\"mechanism\":\"car_jeep\",\"injured_count\":1,\"mass_casualty\":false,\"need_services\":[\"CT\",\"Orthopaedics\",\"TraumaBay\"]}\n\t8b3900e44c…de9f5ca3\t\n6b45b777e0…8c0726e4\n\n\n3\n\t2026-12-18T19:38:25.788Z\tCR-494afe70-6d83-4177-aaa9-a2d4b34e583b\tINTAKE_CREATED\t\n{\"source\":\"web\",\"mechanism\":\"car_jeep\",\"injured_count\":1,\"mass_casualty\":false,\"need_services\":[\"CT\",\"Orthopaedics\",\"TraumaBay\"]}\n\t6b45b777e0…8c0726e4\t\n92f19ca56b…ba5ae340\n\n\n4\n\t2026-12-18T19:38:39.347Z\tCR-494afe70-6d83-4177-aaa9-a2d4b34e583b\tROUTING_RANKED\t\n{\"recommended_hospital_id\":\"aiims-bhubaneswar\",\"travel_source\":\"fallback\",\"ranked_count\":6,\"blocked_count\":2,\"golden_hour_min\":60}\n\t92f19ca56b…ba5ae340\t\n8c41fab35e…6f6b9561\n\n\n5\n\t2026-12-18T19:39:17.884Z\tHOSPITAL:aiims-bhubaneswar\tDEMO_EXPIRY\t\n{\"hospital_id\":\"aiims-bhubaneswar\",\"service\":\"CT\",\"age_minutes\":241}\n\t8c41fab35e…6f6b9561\t\n69415975d2…a848acc4\n\n\n6\n\t2026-12-18T19:39:18.008Z\tCR-494afe70-6d83-4177-aaa9-a2d4b34e583b\tROUTING_RANKED\t\n{\"recommended_hospital_id\":\"kims-bhubaneswar\",\"travel_source\":\"fallback\",\"ranked_count\":5,\"blocked_count\":3,\"golden_hour_min\":60}\n\t69415975d2…a848acc4\t\nd571915179…2a1bd9ff\n\n\n7\n\t2026-12-18T19:40:09.359Z\tCR-494afe70-6d83-4177-aaa9-a2d4b34e583b\tROUTING_CONFIRMED\t\n{\"hospital_id\":\"kims-bhubaneswar\",\"recommended_hospital_id\":\"kims-bhubaneswar\",\"override\":false,\"override_reason\":null}\n\td571915179…2a1bd9ff\t\n67e2b5a142…8e37d724\n\n\n8\n\t2026-12-18T19:40:09.359Z\tCR-494afe70-6d83-4177-aaa9-a2d4b34e583b\tHANDOFF_GENERATED\t\n{\"hospital_id\":\"kims-bhubaneswar\",\"confirmation_audit_seq\":7}\n\t67e2b5a142…8e37d724\t\n093de5a158…03dcd1da\nScope note: incident filtering occurs after global-chain verification. Tamper simulation exists only in automated tests; no destructive control is exposed in this UI. Hash chaining provides tamper evidence, not tamper-proof storage.",
+  "simulation_text": "Skip to content\nCRASHRIGHT AI\n108 DECISION-SUPPORT COCKPIT\nDECISION SUPPORT — HUMAN CONFIRMATION REQUIRED — NOT A DIAGNOSIS\nNH-16\nBHUBANESWAR\nCUTTACK\nKHORDHA\nTANGI\nCockpit\nHandoff\nAudit\nSimulation\nEvidence\nSYSTEM PULSE\n19:41:21.066 UTC\n\nDecision support. Not a diagnosis. ER team to assess on arrival.\n\nSYNTHETIC CAPABILITY SEEDS · HUMAN CONFIRMATION REQUIRED\n\nSIMULATION / REPRODUCIBLE SOFTWARE EVIDENCE\n\n100-case deterministic benchmark\n\nCompare routing policies inside a synthetic model. This page does not contain patient outcomes, clinical validation, or a measured intervention effect.\n\nSIMULATED POC BENCHMARK — NOT CLINICAL VALIDATION\n\nDecision support. Not a diagnosis. ER team to assess on arrival.\n\nDETERMINISTIC SOFTWARE EXPERIMENT\n\nNEAREST versus CRASHRIGHT heuristic\n\nmulberry32 seed 108 · 100 synthetic cases · fixed capability time · repeatable expiry overlay · haversine fallback only · no network and no clinical outcomes\n\nRe-run seed 108\nDownload JSON\n\nMISMATCH AVOIDED\n\n98.21%\n\n55 / 56 nearest-gap cases\n\nAmong cases where NEAREST lacks a HIGH critical need: percentage where CRASHRIGHT has every HIGH critical need available and ranked travel is within the 60-minute ASSUMPTION.\n\nAVERAGE TRAVEL DELTA\n\n12.82 min\n\nCRASHRIGHT minus NEAREST\n\nMean CRASHRIGHT travel minus NEAREST travel across cases with a recommendation; positive values indicate additional estimated travel.\n\nGOLDEN HOUR VIOLATIONS\n\n0.00%\n\n0 ranked cases\n\nPercentage of cases with a recommendation where ranked travel exceeds the 60-minute ASSUMPTION.\n\nSIMULATED TRANSFER-RISK SURROGATE\n\n98.21%\n\n55 / 56 nearest-gap cases\n\nSIMULATED SURROGATE: among cases where NEAREST lacks a HIGH critical need, percentage where CRASHRIGHT avoids capability_block. This is not a measured clinical outcome.\n\nCUSTOM SVG / PERCENTAGE METRICS\n\nSimulated surrogate profile\nNOT CLINICAL VALIDATION\nMISMATCH AVOIDED\n98.21%\n0\n100%\nGOLDEN HOUR VIOLATIONS\n0.00%\n0\n100%\nSIMULATED TRANSFER-RISK SURROGATE\n98.21%\n0\n100%\n\nHigh surrogate percentages can arise when synthetic cases contain capable alternatives. They are consequences of this model, geometry, and seed. They are not measured performance and must not be presented as patient-outcome evidence.\n\nREPRODUCIBILITY / COUNTS\n\nRun ledger\n\nCASES\n\n100\n\nNEAREST HIGH CRITICAL GAP CASES\n\n56\n\nMISMATCH AVOIDED CASES\n\n55\n\nRANKED GOLDEN HOUR VIOLATIONS\n\n0\n\nTRANSFER RISK EXPOSURE AVOIDED CASES\n\n55\n\nNO RECOMMENDATION CASES\n\n0\n\nfixed_capability_time = 2026-01-01T00:00:00.000Z\nlabel = SIMULATED PoC BENCHMARK — NOT CLINICAL VALIDATION\nbanner = Decision support. Not a diagnosis. ER team to assess on arrival.\n\n100 ROWS / SYNTHETIC ONLY\n\nCase-level comparison table\n\nNEAREST minimises travel only. CRASHRIGHT uses the displayed routing heuristic and unstable fallback.\n\nCASE\tMECHANISM\tORIGIN\tTIME\tNEAREST / MIN\tRANKED / MIN\tDELTA\tNEAREST HIGH CRITICAL MISSING\tBLOCK AVOIDED\tGH VIOLATION\tMASS CASUALTY\nSIM-001\ttwo_wheeler\tTangi\t21:21\ttangi-chc\n7.52m\tkhordha-dhh\n11.28m\t3.76\tTraumaBay\tYes\tNo\tNo\nSIM-002\ttwo_wheeler\tCuttack\t02:08\tashwini-cuttack\n8.24m\tashwini-cuttack\n8.24m\t0\tNone\tNo\tNo\tNo\nSIM-003\ttwo_wheeler\tTangi\t15:35\ttangi-chc\n15.83m\tkhordha-dhh\n24.07m\t8.24\tTraumaBay\tYes\tNo\tNo\nSIM-004\tcar_jeep\tTangi\t04:03\ttangi-chc\n7.79m\tkhordha-dhh\n21.83m\t14.04\tCT\tYes\tNo\tNo\nSIM-005\ttwo_wheeler\tBhubaneswar\t20:02\tkims-bhubaneswar\n2.18m\tkims-bhubaneswar\n2.18m\t0\tNone\tNo\tNo\tACTIVE\nSIM-006\tcar_jeep\tCuttack\t20:41\tscb-cuttack\n7.82m\tsum-ultimate\n42.9m\t35.08\tICU\tYes\tNo\tNo\nSIM-007\tcar_jeep\tCuttack\t11:04\tscb-cuttack\n12.53m\tscb-cuttack\n12.53m\t0\tNone\tNo\tNo\tNo\nSIM-008\ttwo_wheeler\tBhubaneswar\t11:43\taiims-bhubaneswar\n5.5m\taiims-bhubaneswar\n5.5m\t0\tNone\tNo\tNo\tNo\nSIM-009\ttwo_wheeler\tBhubaneswar\t03:31\taiims-bhubaneswar\n1.02m\tkims-bhubaneswar\n7.8m\t6.78\tNone\tNo\tNo\tNo\nSIM-010\ttwo_wheeler\tCuttack\t04:55\tscb-cuttack\n2.89m\tsum-ultimate\n35.84m\t32.95\tNone\tNo\tNo\tNo\nSIM-011\tcar_jeep\tTangi\t02:14\ttangi-chc\n13.42m\tkhordha-dhh\n22.08m\t8.66\tCT, TraumaBay\tYes\tNo\tNo\nSIM-012\ttwo_wheeler\tKhordha\t17:03\tkhordha-dhh\n12.07m\tkhordha-dhh\n12.07m\t0\tNone\tNo\tNo\tNo\nSIM-013\ttwo_wheeler\tTangi\t19:43\ttangi-chc\n9.57m\tkhordha-dhh\n19.1m\t9.53\tCT, Neurosurgery\tNo\tNo\tNo\nSIM-014\tpedestrian_hit\tCuttack\t16:43\tscb-cuttack\n11.47m\tsum-ultimate\n23.91m\t12.44\tCT, ICU\tYes\tNo\tNo\nSIM-015\ttwo_wheeler\tBhubaneswar\t11:25\tkims-bhubaneswar\n8.68m\taiims-bhubaneswar\n8.98m\t0.3\tICU\tYes\tNo\tACTIVE\nSIM-016\ttwo_wheeler\tBhubaneswar\t06:03\taiims-bhubaneswar\n5.04m\taiims-bhubaneswar\n5.04m\t0\tNone\tNo\tNo\tNo\nSIM-017\tcar_jeep\tCuttack\t17:00\tashwini-cuttack\n7.45m\tashwini-cuttack\n7.45m\t0\tNone\tNo\tNo\tNo\nSIM-018\ttwo_wheeler\tTangi\t15:29\ttangi-chc\n11.59m\tkims-bhubaneswar\n55.43m\t43.84\tCT, Neurosurgery, TraumaBay\tYes\tNo\tNo\nSIM-019\tbus_truck\tTangi\t12:13\tkhordha-dhh\n5.16m\tkhordha-dhh\n5.16m\t0\tNone\tNo\tNo\tNo\nSIM-020\ttwo_wheeler\tKhordha\t12:21\ttangi-chc\n4.76m\tkhordha-dhh\n12.67m\t7.91\tTraumaBay\tYes\tNo\tNo\nSIM-021\ttwo_wheeler\tCuttack\t04:28\tscb-cuttack\n9.52m\tscb-cuttack\n9.52m\t0\tNone\tNo\tNo\tNo\nSIM-022\ttwo_wheeler\tBhubaneswar\t07:57\taiims-bhubaneswar\n2.1m\tkims-bhubaneswar\n10.89m\t8.79\tNone\tNo\tNo\tNo\nSIM-023\tother\tKhordha\t22:02\tkhordha-dhh\n7.94m\tkims-bhubaneswar\n35.85m\t27.91\tICU\tYes\tNo\tACTIVE\nSIM-024\tcar_jeep\tTangi\t16:24\ttangi-chc\n11.29m\tkhordha-dhh\n25.2m\t13.91\tCT, TraumaBay\tYes\tNo\tNo\nSIM-025\ttwo_wheeler\tBhubaneswar\t19:49\taiims-bhubaneswar\n1.22m\tkims-bhubaneswar\n9.37m\t8.15\tNone\tNo\tNo\tACTIVE\nSIM-026\ttwo_wheeler\tTangi\t22:34\ttangi-chc\n11.04m\tkhordha-dhh\n15.34m\t4.3\tTraumaBay\tYes\tNo\tNo\nSIM-027\tbus_truck\tBhubaneswar\t12:17\tkims-bhubaneswar\n5.42m\tkims-bhubaneswar\n5.42m\t0\tNone\tNo\tNo\tNo\nSIM-028\ttwo_wheeler\tTangi\t18:04\ttangi-chc\n10.85m\tkims-bhubaneswar\n50.53m\t39.68\tICU, TraumaBay\tYes\tNo\tACTIVE\nSIM-029\tother\tTangi\t07:07\ttangi-chc\n6.05m\ttangi-chc\n6.05m\t0\tNone\tNo\tNo\tNo\nSIM-030\ttwo_wheeler\tCuttack\t23:54\tscb-cuttack\n7.94m\tscb-cuttack\n7.94m\t0\tNone\tNo\tNo\tNo\nSIM-031\ttwo_wheeler\tTangi\t08:13\tkhordha-dhh\n8.32m\tkims-bhubaneswar\n40.31m\t31.99\tTraumaBay\tYes\tNo\tNo\nSIM-032\tcar_jeep\tKhordha\t19:15\tkhordha-dhh\n8.93m\tsum-ultimate\n35.99m\t27.06\tNeurosurgery, ICU\tYes\tNo\tNo\nSIM-033\ttwo_wheeler\tKhordha\t06:30\tkhordha-dhh\n12.82m\tkims-bhubaneswar\n37.73m\t24.91\tNeurosurgery, ICU, Burns\tYes\tNo\tNo\nSIM-034\tpedestrian_hit\tKhordha\t06:20\tkhordha-dhh\n9.1m\tsum-ultimate\n37.5m\t28.4\tNone\tNo\tNo\tNo\nSIM-035\tother\tKhordha\t10:20\tkhordha-dhh\n7.84m\tkims-bhubaneswar\n40.97m\t33.13\tNone\tNo\tNo\tNo\nSIM-036\ttwo_wheeler\tBhubaneswar\t14:49\taiims-bhubaneswar\n2.75m\tkims-bhubaneswar\n7.16m\t4.41\tNeurosurgery\tYes\tNo\tNo\nSIM-037\ttwo_wheeler\tTangi\t17:07\ttangi-chc\n12.73m\tkhordha-dhh\n23.15m\t10.42\tTraumaBay\tYes\tNo\tNo\nSIM-038\ttwo_wheeler\tTangi\t06:45\ttangi-chc\n11.81m\tkims-bhubaneswar\n52.53m\t40.72\tCT, Neurosurgery, TraumaBay\tYes\tNo\tNo\nSIM-039\ttwo_wheeler\tCuttack\t01:13\tscb-cuttack\n13.83m\tscb-cuttack\n13.83m\t0\tNone\tNo\tNo\tNo\nSIM-040\tpedestrian_hit\tCuttack\t09:28\tashwini-cuttack\n8.41m\tscb-cuttack\n11.38m\t2.97\tNeurosurgery\tYes\tNo\tNo\nSIM-041\ttwo_wheeler\tCuttack\t10:34\tashwini-cuttack\n7.13m\tsum-ultimate\n33.69m\t26.56\tNone\tNo\tNo\tACTIVE\nSIM-042\ttwo_wheeler\tTangi\t05:17\ttangi-chc\n10.31m\tkhordha-dhh\n23.92m\t13.61\tTraumaBay\tYes\tNo\tNo\nSIM-043\ttwo_wheeler\tTangi\t23:43\ttangi-chc\n7.96m\tkims-bhubaneswar\n51.84m\t43.88\tICU, TraumaBay\tYes\tNo\tACTIVE\nSIM-044\tpedestrian_hit\tTangi\t11:44\ttangi-chc\n9.82m\tsum-ultimate\n54.05m\t44.23\tCT, TraumaBay\tYes\tNo\tNo\nSIM-045\ttwo_wheeler\tTangi\t14:49\tkhordha-dhh\n10.04m\tsum-ultimate\n52.67m\t42.63\tNeurosurgery\tYes\tNo\tNo\nSIM-046\ttwo_wheeler\tCuttack\t12:13\tscb-cuttack\n10.17m\tscb-cuttack\n10.17m\t0\tNone\tNo\tNo\tNo\nSIM-047\ttwo_wheeler\tCuttack\t21:31\tashwini-cuttack\n3.61m\tscb-cuttack\n7.26m\t3.65\tTraumaBay\tYes\tNo\tNo\nSIM-048\ttwo_wheeler\tTangi\t04:00\ttangi-chc\n5.91m\tkhordha-dhh\n15.82m\t9.91\tTraumaBay\tYes\tNo\tNo\nSIM-049\tother\tKhordha\t23:33\tkhordha-dhh\n3.85m\tkims-bhubaneswar\n30.16m\t26.31\tICU\tYes\tNo\tACTIVE\nSIM-050\ttwo_wheeler\tKhordha\t18:03\ttangi-chc\n3.29m\ttangi-chc\n3.29m\t0\tNone\tNo\tNo\tNo\nSIM-051\tpedestrian_hit\tCuttack\t17:48\tscb-cuttack\n7.14m\tashwini-cuttack\n9.55m\t2.41\tCT\tYes\tNo\tNo\nSIM-052\tpedestrian_hit\tTangi\t12:59\tkhordha-dhh\n6.45m\tkims-bhubaneswar\n38.45m\t32\tNeurosurgery, ICU\tYes\tNo\tNo\nSIM-053\tbus_truck\tKhordha\t15:12\tkhordha-dhh\n12.71m\tkims-bhubaneswar\n33.33m\t20.62\tNeurosurgery, ICU\tYes\tNo\tACTIVE\nSIM-054\ttwo_wheeler\tKhordha\t02:25\ttangi-chc\n5.99m\tkims-bhubaneswar\n42.55m\t36.56\tCT, Neurosurgery, TraumaBay\tYes\tNo\tNo\nSIM-055\ttwo_wheeler\tBhubaneswar\t00:13\taiims-bhubaneswar\n7.31m\tcapital-bhubaneswar\n12.51m\t5.2\tNeurosurgery\tYes\tNo\tNo\nSIM-056\tbus_truck\tKhordha\t09:42\tkhordha-dhh\n6.39m\tkims-bhubaneswar\n32.33m\t25.94\tNeurosurgery, ICU\tYes\tNo\tNo\nSIM-057\tcar_jeep\tBhubaneswar\t16:32\taiims-bhubaneswar\n2.73m\tkims-bhubaneswar\n11.23m\t8.5\tNone\tNo\tNo\tNo\nSIM-058\ttwo_wheeler\tKhordha\t07:39\tkhordha-dhh\n0.43m\tkhordha-dhh\n0.43m\t0\tNone\tNo\tNo\tNo\nSIM-059\ttwo_wheeler\tCuttack\t08:38\tashwini-cuttack\n4.39m\tsum-ultimate\n40.35m\t35.96\tNone\tNo\tNo\tACTIVE\nSIM-060\ttwo_wheeler\tCuttack\t13:39\tashwini-cuttack\n10.72m\tscb-cuttack\n14.42m\t3.7\tNeurosurgery\tYes\tNo\tNo\nSIM-061\ttwo_wheeler\tKhordha\t14:36\tkhordha-dhh\n7.08m\taiims-bhubaneswar\n45.25m\t38.17\tICU, TraumaBay\tYes\tNo\tACTIVE\nSIM-062\ttwo_wheeler\tCuttack\t22:13\tscb-cuttack\n9.28m\tscb-cuttack\n9.28m\t0\tNone\tNo\tNo\tNo\nSIM-063\tcar_jeep\tKhordha\t20:52\tkhordha-dhh\n4.38m\tkhordha-dhh\n4.38m\t0\tNone\tNo\tNo\tNo\nSIM-064\tcar_jeep\tTangi\t20:46\ttangi-chc\n4.07m\tkhordha-dhh\n16.43m\t12.36\tCT, TraumaBay\tYes\tNo\tNo\nSIM-065\tpedestrian_hit\tTangi\t18:47\ttangi-chc\n10.02m\tkhordha-dhh\n20.8m\t10.78\tCT, TraumaBay\tYes\tNo\tNo\nSIM-066\tother\tKhordha\t14:24\tkhordha-dhh\n7.69m\tkhordha-dhh\n7.69m\t0\tNone\tNo\tNo\tNo\nSIM-067\ttwo_wheeler\tKhordha\t03:40\tkhordha-dhh\n14.2m\tkhordha-dhh\n14.2m\t0\tNone\tNo\tNo\tNo\nSIM-068\tbus_truck\tTangi\t13:04\ttangi-chc\n7.21m\tkhordha-dhh\n21.04m\t13.83\tCT, TraumaBay\tYes\tNo\tNo\nSIM-069\tcar_jeep\tBhubaneswar\t06:21\tcapital-bhubaneswar\n8.72m\tsum-ultimate\n10.57m\t1.85\tCT\tYes\tNo\tNo\nSIM-070\tother\tBhubaneswar\t19:44\tcapital-bhubaneswar\n3.23m\tcapital-bhubaneswar\n3.23m\t0\tNone\tNo\tNo\tNo\nSIM-071\tpedestrian_hit\tKhordha\t01:17\tkhordha-dhh\n11.96m\tkims-bhubaneswar\n24.81m\t12.85\tNeurosurgery, ICU\tYes\tNo\tNo\nSIM-072\ttwo_wheeler\tBhubaneswar\t10:24\tkims-bhubaneswar\n6.77m\tkims-bhubaneswar\n6.77m\t0\tNone\tNo\tNo\tNo\nSIM-073\ttwo_wheeler\tBhubaneswar\t07:38\tkims-bhubaneswar\n5.41m\tkims-bhubaneswar\n5.41m\t0\tNone\tNo\tNo\tACTIVE\nSIM-074\tother\tKhordha\t14:30\tkhordha-dhh\n12.38m\tkhordha-dhh\n12.38m\t0\tNone\tNo\tNo\tNo\nSIM-075\ttwo_wheeler\tCuttack\t17:22\tashwini-cuttack\n3.54m\tashwini-cuttack\n3.54m\t0\tNone\tNo\tNo\tNo\nSIM-076\tcar_jeep\tCuttack\t15:55\tscb-cuttack\n14.89m\tscb-cuttack\n14.89m\t0\tNone\tNo\tNo\tNo\nSIM-077\tpedestrian_hit\tTangi\t13:13\ttangi-chc\n4.94m\tkhordha-dhh\n18.19m\t13.25\tCT\tYes\tNo\tNo\nSIM-078\tbus_truck\tCuttack\t22:43\tscb-cuttack\n9.19m\tscb-cuttack\n9.19m\t0\tNone\tNo\tNo\tNo\nSIM-079\ttwo_wheeler\tBhubaneswar\t02:48\taiims-bhubaneswar\n3.34m\tkims-bhubaneswar\n6.6m\t3.26\tNeurosurgery\tYes\tNo\tNo\nSIM-080\tcar_jeep\tBhubaneswar\t18:54\taiims-bhubaneswar\n2.87m\tcapital-bhubaneswar\n7.94m\t5.07\tCT\tYes\tNo\tNo\nSIM-081\tbus_truck\tKhordha\t01:05\tkhordha-dhh\n9.36m\tkims-bhubaneswar\n26.38m\t17.02\tNeurosurgery, ICU\tYes\tNo\tNo\nSIM-082\tpedestrian_hit\tTangi\t06:30\ttangi-chc\n9.92m\tkhordha-dhh\n22.02m\t12.1\tCT, TraumaBay\tYes\tNo\tNo\nSIM-083\tbus_truck\tKhordha\t09:13\tkhordha-dhh\n9.77m\tkims-bhubaneswar\n36.64m\t26.87\tNeurosurgery, ICU, TraumaBay\tYes\tNo\tNo\nSIM-084\ttwo_wheeler\tBhubaneswar\t05:15\taiims-bhubaneswar\n7m\taiims-bhubaneswar\n7m\t0\tNone\tNo\tNo\tNo\nSIM-085\ttwo_wheeler\tTangi\t06:21\ttangi-chc\n8.74m\tkims-bhubaneswar\n49.49m\t40.75\tCT, Neurosurgery, TraumaBay\tYes\tNo\tNo\nSIM-086\ttwo_wheeler\tKhordha\t21:49\tkhordha-dhh\n6.73m\tsum-ultimate\n49.51m\t42.78\tICU, Burns\tYes\tNo\tACTIVE\nSIM-087\ttwo_wheeler\tTangi\t10:03\ttangi-chc\n1.46m\tkhordha-dhh\n12.63m\t11.17\tTraumaBay\tYes\tNo\tNo\nSIM-088\tbus_truck\tKhordha\t04:05\tkhordha-dhh\n10.9m\tsum-ultimate\n46.03m\t35.13\tCT, Neurosurgery, ICU, TraumaBay\tYes\tNo\tNo\nSIM-089\ttwo_wheeler\tKhordha\t08:20\tkhordha-dhh\n7.22m\tkhordha-dhh\n7.22m\t0\tNone\tNo\tNo\tNo\nSIM-090\ttwo_wheeler\tCuttack\t09:32\tscb-cuttack\n3.28m\tsum-ultimate\n37.63m\t34.35\tNeurosurgery, ICU\tYes\tNo\tNo\nSIM-091\tpedestrian_hit\tCuttack\t23:56\tscb-cuttack\n11.22m\tscb-cuttack\n11.22m\t0\tNone\tNo\tNo\tNo\nSIM-092\tcar_jeep\tBhubaneswar\t18:45\tkims-bhubaneswar\n10.47m\tkims-bhubaneswar\n10.47m\t0\tNone\tNo\tNo\tNo\nSIM-093\tcar_jeep\tKhordha\t12:51\tkhordha-dhh\n13.95m\tkims-bhubaneswar\n40.05m\t26.1\tNe",
+  "completed_at": "2026-12-18T19:41:44.400Z",
+  "video": "/home/user/CRASHRIGHT-AI/docs/pitch-assets/crashright-local-flow.webm"
+}

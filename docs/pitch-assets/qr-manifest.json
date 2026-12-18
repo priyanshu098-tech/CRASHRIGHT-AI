@@ -1,0 +1,56 @@
+{
+  "items": [
+    {
+      "slug": "root",
+      "label": "Live product home",
+      "target": "https://crashright-ai.vercel.app",
+      "file": "docs/pitch-assets/qr/root.png"
+    },
+    {
+      "slug": "dispatcher",
+      "label": "Dispatcher cockpit",
+      "target": "https://crashright-ai.vercel.app/dispatcher",
+      "file": "docs/pitch-assets/qr/dispatcher.png"
+    },
+    {
+      "slug": "guided-stale-flip",
+      "label": "Guided stale-flip demo",
+      "target": "https://crashright-ai.vercel.app/dispatcher?demo=staleFlip",
+      "file": "docs/pitch-assets/qr/guided-stale-flip.png"
+    },
+    {
+      "slug": "simulation",
+      "label": "Simulated benchmark",
+      "target": "https://crashright-ai.vercel.app/simulation?demo=run",
+      "file": "docs/pitch-assets/qr/simulation.png"
+    },
+    {
+      "slug": "audit",
+      "label": "Audit chain viewer",
+      "target": "https://crashright-ai.vercel.app/audit?demo=show",
+      "file": "docs/pitch-assets/qr/audit.png"
+    },
+    {
+      "slug": "evidence",
+      "label": "Evidence and safety ledger",
+      "target": "https://crashright-ai.vercel.app/evidence",
+      "file": "docs/pitch-assets/qr/evidence.png"
+    },
+    {
+      "slug": "repository",
+      "label": "Source repository",
+      "target": "https://github.com/priyanshu098-tech/CRASHRIGHT-AI",
+      "file": "docs/pitch-assets/qr/repository.png"
+    }
+  ],
+  "slide_assets": [
+    {
+      "file": "docs/pitch-assets/qr-slide4.png",
+      "target": "https://crashright-ai.vercel.app/dispatcher?demo=staleFlip"
+    },
+    {
+      "file": "docs/pitch-assets/qr-slide9.png",
+      "target": "https://crashright-ai.vercel.app"
+    }
+  ]
+}

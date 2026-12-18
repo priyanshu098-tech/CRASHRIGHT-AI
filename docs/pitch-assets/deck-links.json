@@ -1,0 +1,72 @@
+[
+  {
+    "slide": 1,
+    "label": "LIVE DEMO",
+    "url": "https://crashright-ai.vercel.app"
+  },
+  {
+    "slide": 1,
+    "label": "SOURCE REPO",
+    "url": "https://github.com/priyanshu098-tech/CRASHRIGHT-AI"
+  },
+  {
+    "slide": 4,
+    "label": "COCKPIT",
+    "url": "https://crashright-ai.vercel.app/dispatcher"
+  },
+  {
+    "slide": 4,
+    "label": "STALE FLIP",
+    "url": "https://crashright-ai.vercel.app/dispatcher?demo=staleFlip"
+  },
+  {
+    "slide": 4,
+    "label": "SIMULATION",
+    "url": "https://crashright-ai.vercel.app/simulation?demo=run"
+  },
+  {
+    "slide": 4,
+    "label": "AUDIT",
+    "url": "https://crashright-ai.vercel.app/audit?demo=show"
+  },
+  {
+    "slide": 7,
+    "label": "EVIDENCE",
+    "url": "https://crashright-ai.vercel.app/evidence"
+  },
+  {
+    "slide": 9,
+    "label": "LIVE",
+    "url": "https://crashright-ai.vercel.app"
+  },
+  {
+    "slide": 9,
+    "label": "REPO",
+    "url": "https://github.com/priyanshu098-tech/CRASHRIGHT-AI"
+  },
+  {
+    "slide": 9,
+    "label": "SIMULATION",
+    "url": "https://crashright-ai.vercel.app/simulation?demo=run"
+  },
+  {
+    "slide": 9,
+    "label": "AUDIT",
+    "url": "https://crashright-ai.vercel.app/audit?demo=show"
+  },
+  {
+    "slide": 9,
+    "label": "EVIDENCE LEDGER",
+    "url": "https://crashright-ai.vercel.app/evidence"
+  },
+  {
+    "slide": 10,
+    "label": "LIVE DEMO",
+    "url": "https://crashright-ai.vercel.app"
+  },
+  {
+    "slide": 10,
+    "label": "SOURCE REPO",
+    "url": "https://github.com/priyanshu098-tech/CRASHRIGHT-AI"
+  }
+]
